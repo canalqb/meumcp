@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1301 total, 391 validados free, 910 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1316 total, 399 validados free, 917 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1301
+version: 1316
 createdAt: 2026-11-28
 updatedAt: 2026-11-28
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-11-28T05:57:58.443Z
-> Total descoberto: 1301 | Validados (HTTP 200 + free): 391 | Pulados (licença paga/enterprise): 910
+> Última execução: 2026-11-28T19:28:06.443Z
+> Total descoberto: 1316 | Validados (HTTP 200 + free): 399 | Pulados (licença paga/enterprise): 917
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -412,6 +412,14 @@ updatedAt: 2026-11-28
 | abigailhaddad/data-stories | Python | 0 | MIT |  | [repo](https://github.com/abigailhaddad/data-stories) |
 | KhaledDawod88/pmp-post-kit | Python | 0 | MIT |  | [repo](https://github.com/KhaledDawod88/pmp-post-kit) |
 | KhaledDawod88/study-sprint-planner | Python | 0 | MIT |  | [repo](https://github.com/KhaledDawod88/study-sprint-planner) |
+| liferes/repofresh | Python | 0 | MIT | audit, cli, developer-tools | [repo](https://github.com/liferes/repofresh) |
+| micharthy/campi | TypeScript | 0 | MIT |  | [repo](https://github.com/micharthy/campi) |
+| mambalabsdev/mcp-github-repo-search | TypeScript | 0 | MIT |  | [repo](https://github.com/mambalabsdev/mcp-github-repo-search) |
+| Boursyt/homelab-alerting-bots | Python | 0 | MIT |  | [repo](https://github.com/Boursyt/homelab-alerting-bots) |
+| mahfuzhasanreza/CrackIt | TypeScript | 0 | MIT | authjs, interview-preparation, job-tracker | [repo](https://github.com/mahfuzhasanreza/CrackIt) |
+| Eyal-Elbaz/BrainMash | TypeScript | 0 | MIT | knowledge-base, knowledge-based-ai, markdown | [repo](https://github.com/Eyal-Elbaz/BrainMash) |
+| bzenky/summa | Python | 0 | MIT | astro, fastapi, llm | [repo](https://github.com/bzenky/summa) |
+| abigailhaddad/data-story-template | Python | 0 | MIT |  | [repo](https://github.com/abigailhaddad/data-story-template) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1325,6 +1333,13 @@ updatedAt: 2026-11-28
 - dogukanveziroglu/sen421-vm-vs-container — licença: unknown
 - AlucardYagamiGame/TechRemind — licença: unknown
 - RimgO/jp-government-topics — licença: unknown
+- pikarepo/Testify — licença: unknown
+- dhairyabhavsar23/ticket-assistant — licença: unknown
+- Jeet-web2026/sourceAI — licença: unknown
+- djouzayounes6/ai-meeting-assistant — licença: unknown
+- zcsaqueeb/telegram-auto-bot — licença: unknown
+- AbhinandanKumar887/AI_Powered-Blog-Generating-Agent — licença: unknown
+- djouzayounes6/ai-research-map — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

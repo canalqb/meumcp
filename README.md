@@ -302,6 +302,22 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-11-28T19:27:56.144Z | liferes/repofresh | 0 | MIT | 200 |
+
+| 2026-11-28T19:27:56.943Z | micharthy/campi | 0 | MIT | 200 |
+
+| 2026-11-28T19:27:57.829Z | mambalabsdev/mcp-github-repo-search | 0 | MIT | 200 |
+
+| 2026-11-28T19:28:00.813Z | Boursyt/homelab-alerting-bots | 0 | MIT | 200 |
+
+| 2026-11-28T19:28:01.628Z | mahfuzhasanreza/CrackIt | 0 | MIT | 200 |
+
+| 2026-11-28T19:28:02.385Z | Eyal-Elbaz/BrainMash | 0 | MIT | 200 |
+
+| 2026-11-28T19:28:04.754Z | bzenky/summa | 0 | MIT | 200 |
+
+| 2026-11-28T19:28:05.672Z | abigailhaddad/data-story-template | 0 | MIT | 200 |
+
 | 2026-11-27T20:35:36.788Z | msvdsudarsan/hb-yield-level-set | 0 | MIT | 200 |
 
 | 2026-11-27T20:35:37.648Z | abigailhaddad/data-stories | 0 | MIT | 200 |
