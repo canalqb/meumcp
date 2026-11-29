@@ -19076,5 +19076,89 @@
       "makefun"
     ],
     "readme_absorbed": "Rizkijack/u-keen-tapir-59-memory-systems-challenge-entry"
+  },
+  {
+    "id": 1476991044,
+    "full_name": "Ananya-class/Skillswap",
+    "url": "https://github.com/Ananya-class/Skillswap",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-11-29T19:51:02.352Z",
+    "topics": [],
+    "readme_absorbed": "Ananya-class/Skillswap"
+  },
+  {
+    "id": 1476956638,
+    "full_name": "HeRaNext/viral-trends",
+    "url": "https://github.com/HeRaNext/viral-trends",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-11-29T19:51:03.200Z",
+    "topics": [],
+    "readme_absorbed": "HeRaNext/viral-trends"
+  },
+  {
+    "id": 1476911933,
+    "full_name": "OneRustMan/TB2_Topicos",
+    "url": "https://github.com/OneRustMan/TB2_Topicos",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-11-29T19:51:04.101Z",
+    "topics": [],
+    "readme_absorbed": "OneRustMan/TB2_Topicos"
+  },
+  {
+    "id": 1476915646,
+    "full_name": "fragolarika-lang/VetASAP",
+    "url": "https://github.com/fragolarika-lang/VetASAP",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-11-29T19:51:04.930Z",
+    "topics": [],
+    "readme_absorbed": "fragolarika-lang/VetASAP"
+  },
+  {
+    "id": 1476898603,
+    "full_name": "vinhwin1810/vertex-learning",
+    "url": "https://github.com/vinhwin1810/vertex-learning",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-11-29T19:51:05.856Z",
+    "topics": [
+      "codex",
+      "nextjs",
+      "openai",
+      "posthog",
+      "sanity"
+    ],
+    "readme_absorbed": "vinhwin1810/vertex-learning"
+  },
+  {
+    "id": 1476931606,
+    "full_name": "Sukuna654378/News-Topic-Classifier",
+    "url": "https://github.com/Sukuna654378/News-Topic-Classifier",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-11-29T19:51:06.731Z",
+    "topics": [],
+    "readme_absorbed": null
   }
 ]

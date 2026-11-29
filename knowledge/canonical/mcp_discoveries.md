@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1321 total, 399 validados free, 922 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1327 total, 399 validados free, 928 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1321
+version: 1327
 createdAt: 2026-11-29
 updatedAt: 2026-11-29
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-11-29T05:11:27.402Z
-> Total descoberto: 1321 | Validados (HTTP 200 + free): 399 | Pulados (licença paga/enterprise): 922
+> Última execução: 2026-11-29T19:51:06.734Z
+> Total descoberto: 1327 | Validados (HTTP 200 + free): 399 | Pulados (licença paga/enterprise): 928
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -1345,6 +1345,12 @@ updatedAt: 2026-11-29
 - Centurybbx/clec-wiki — licença: unknown
 - Ranjith1723/intelligent-study-planner — licença: unknown
 - Rizkijack/u-keen-tapir-59-memory-systems-challenge-entry — licença: NOASSERTION
+- Ananya-class/Skillswap — licença: unknown
+- HeRaNext/viral-trends — licença: unknown
+- OneRustMan/TB2_Topicos — licença: unknown
+- fragolarika-lang/VetASAP — licença: unknown
+- vinhwin1810/vertex-learning — licença: unknown
+- Sukuna654378/News-Topic-Classifier — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
