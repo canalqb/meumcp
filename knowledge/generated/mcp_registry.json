@@ -19006,5 +19006,75 @@
     "validated_at": "2026-11-28T19:28:06.441Z",
     "topics": [],
     "readme_absorbed": "djouzayounes6/ai-research-map"
+  },
+  {
+    "id": 1476262635,
+    "full_name": "tsehowingpeter-sys/hkdse-chemlab",
+    "url": "https://github.com/tsehowingpeter-sys/hkdse-chemlab",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-11-29T05:11:24.009Z",
+    "topics": [],
+    "readme_absorbed": "tsehowingpeter-sys/hkdse-chemlab"
+  },
+  {
+    "id": 1476241458,
+    "full_name": "kingtmc314/deductive-geometry",
+    "url": "https://github.com/kingtmc314/deductive-geometry",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-11-29T05:11:24.956Z",
+    "topics": [],
+    "readme_absorbed": "kingtmc314/deductive-geometry"
+  },
+  {
+    "id": 1476241381,
+    "full_name": "Centurybbx/clec-wiki",
+    "url": "https://github.com/Centurybbx/clec-wiki",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-11-29T05:11:25.751Z",
+    "topics": [],
+    "readme_absorbed": "Centurybbx/clec-wiki"
+  },
+  {
+    "id": 1476204766,
+    "full_name": "Ranjith1723/intelligent-study-planner",
+    "url": "https://github.com/Ranjith1723/intelligent-study-planner",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-11-29T05:11:26.574Z",
+    "topics": [],
+    "readme_absorbed": "Ranjith1723/intelligent-study-planner"
+  },
+  {
+    "id": 1476226400,
+    "full_name": "Rizkijack/u-keen-tapir-59-memory-systems-challenge-entry",
+    "url": "https://github.com/Rizkijack/u-keen-tapir-59-memory-systems-challenge-entry",
+    "language": "Python",
+    "stars": 0,
+    "license": "NOASSERTION",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-11-29T05:11:27.400Z",
+    "topics": [
+      "ai-agents",
+      "bounties",
+      "code",
+      "makefun"
+    ],
+    "readme_absorbed": "Rizkijack/u-keen-tapir-59-memory-systems-challenge-entry"
   }
 ]
