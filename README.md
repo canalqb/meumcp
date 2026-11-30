@@ -302,6 +302,14 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-11-30T05:48:25.172Z | Dr-Titus100/titus-scraper | 0 | MIT | 200 |
+
+| 2026-11-30T05:48:26.363Z | NoelKhan/home-studio-app | 0 | MIT | 200 |
+
+| 2026-11-30T05:48:27.384Z | mz-dev/Otto2mation | 0 | MIT | 200 |
+
+| 2026-11-30T05:48:32.648Z | i-mohit-malik/ros2-jazzy-from-scratch | 0 | MIT | 200 |
+
 | 2026-11-28T19:27:56.144Z | liferes/repofresh | 0 | MIT | 200 |
 
 | 2026-11-28T19:27:56.943Z | micharthy/campi | 0 | MIT | 200 |

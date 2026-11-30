@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1327 total, 399 validados free, 928 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1338 total, 403 validados free, 935 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1327
-createdAt: 2026-11-29
-updatedAt: 2026-11-29
+version: 1338
+createdAt: 2026-11-30
+updatedAt: 2026-11-30
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-11-29T19:51:06.734Z
-> Total descoberto: 1327 | Validados (HTTP 200 + free): 399 | Pulados (licença paga/enterprise): 928
+> Última execução: 2026-11-30T05:48:36.048Z
+> Total descoberto: 1338 | Validados (HTTP 200 + free): 403 | Pulados (licença paga/enterprise): 935
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -420,6 +420,10 @@ updatedAt: 2026-11-29
 | Eyal-Elbaz/BrainMash | TypeScript | 0 | MIT | knowledge-base, knowledge-based-ai, markdown | [repo](https://github.com/Eyal-Elbaz/BrainMash) |
 | bzenky/summa | Python | 0 | MIT | astro, fastapi, llm | [repo](https://github.com/bzenky/summa) |
 | abigailhaddad/data-story-template | Python | 0 | MIT |  | [repo](https://github.com/abigailhaddad/data-story-template) |
+| Dr-Titus100/titus-scraper | Python | 0 | MIT | claude-skill, news-analysis, python | [repo](https://github.com/Dr-Titus100/titus-scraper) |
+| NoelKhan/home-studio-app | TypeScript | 0 | MIT | golden-hour, lighting, nextjs | [repo](https://github.com/NoelKhan/home-studio-app) |
+| mz-dev/Otto2mation | Python | 0 | MIT |  | [repo](https://github.com/mz-dev/Otto2mation) |
+| i-mohit-malik/ros2-jazzy-from-scratch | Python | 0 | MIT | gazebo-harmonic, robotics, ros2 | [repo](https://github.com/i-mohit-malik/ros2-jazzy-from-scratch) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1351,6 +1355,13 @@ updatedAt: 2026-11-29
 - fragolarika-lang/VetASAP — licença: unknown
 - vinhwin1810/vertex-learning — licença: unknown
 - Sukuna654378/News-Topic-Classifier — licença: unknown
+- Death-by-pip/topic-timer — licença: unknown
+- pruthvi-bullwork/ublox_x20d — licença: unknown
+- emiliamima-png/topic-map-csv — licença: unknown
+- caole120305-creator/topic4-paper-trading-bot-risk-sizing — licença: unknown
+- basyirghifari/trending_topics_id — licença: unknown
+- EliabMena/lab12-topicos2 — licença: unknown
+- quyenhoang0712/K5-L23-Day16-DriveSearch — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
