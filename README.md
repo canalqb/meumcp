@@ -302,6 +302,10 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-01T00:51:57.292Z | joeoliveimpact/real-reel-skill | 0 | MIT | 200 |
+
+| 2026-12-01T00:51:58.490Z | youssefdahroug/ai-news-topic-classifier | 0 | MIT | 200 |
+
 | 2026-11-30T05:48:25.172Z | Dr-Titus100/titus-scraper | 0 | MIT | 200 |
 
 | 2026-11-30T05:48:26.363Z | NoelKhan/home-studio-app | 0 | MIT | 200 |

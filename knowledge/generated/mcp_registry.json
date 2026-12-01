@@ -19327,5 +19327,70 @@
     "validated_at": "2026-11-30T05:48:36.045Z",
     "topics": [],
     "readme_absorbed": "quyenhoang0712/K5-L23-Day16-DriveSearch"
+  },
+  {
+    "id": 1478622993,
+    "full_name": "deepanshu8260/sciagent",
+    "url": "https://github.com/deepanshu8260/sciagent",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-01T00:51:53.121Z",
+    "topics": [],
+    "readme_absorbed": "deepanshu8260/sciagent"
+  },
+  {
+    "id": 1478569025,
+    "full_name": "ferbisbuildin/TrendHawk",
+    "url": "https://github.com/ferbisbuildin/TrendHawk",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-01T00:51:54.442Z",
+    "topics": [],
+    "readme_absorbed": "ferbisbuildin/TrendHawk"
+  },
+  {
+    "id": 1478571526,
+    "full_name": "rupaqchetrii/nexora",
+    "url": "https://github.com/rupaqchetrii/nexora",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-01T00:51:56.003Z",
+    "topics": [],
+    "readme_absorbed": "rupaqchetrii/nexora"
+  },
+  {
+    "id": 1478570735,
+    "full_name": "joeoliveimpact/real-reel-skill",
+    "url": "https://github.com/joeoliveimpact/real-reel-skill",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-01T00:51:57.292Z",
+    "topics": [],
+    "readme_absorbed": "joeoliveimpact/real-reel-skill"
+  },
+  {
+    "id": 1478564300,
+    "full_name": "youssefdahroug/ai-news-topic-classifier",
+    "url": "https://github.com/youssefdahroug/ai-news-topic-classifier",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-01T00:51:58.490Z",
+    "topics": [],
+    "readme_absorbed": "youssefdahroug/ai-news-topic-classifier"
   }
 ]

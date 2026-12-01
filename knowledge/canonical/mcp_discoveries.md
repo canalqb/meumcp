@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1338 total, 403 validados free, 935 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1343 total, 405 validados free, 938 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1338
-createdAt: 2026-11-30
-updatedAt: 2026-11-30
+version: 1343
+createdAt: 2026-12-01
+updatedAt: 2026-12-01
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-11-30T05:48:36.048Z
-> Total descoberto: 1338 | Validados (HTTP 200 + free): 403 | Pulados (licença paga/enterprise): 935
+> Última execução: 2026-12-01T00:51:58.493Z
+> Total descoberto: 1343 | Validados (HTTP 200 + free): 405 | Pulados (licença paga/enterprise): 938
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -424,6 +424,8 @@ updatedAt: 2026-11-30
 | NoelKhan/home-studio-app | TypeScript | 0 | MIT | golden-hour, lighting, nextjs | [repo](https://github.com/NoelKhan/home-studio-app) |
 | mz-dev/Otto2mation | Python | 0 | MIT |  | [repo](https://github.com/mz-dev/Otto2mation) |
 | i-mohit-malik/ros2-jazzy-from-scratch | Python | 0 | MIT | gazebo-harmonic, robotics, ros2 | [repo](https://github.com/i-mohit-malik/ros2-jazzy-from-scratch) |
+| joeoliveimpact/real-reel-skill | Python | 0 | MIT |  | [repo](https://github.com/joeoliveimpact/real-reel-skill) |
+| youssefdahroug/ai-news-topic-classifier | Python | 0 | MIT |  | [repo](https://github.com/youssefdahroug/ai-news-topic-classifier) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1362,6 +1364,9 @@ updatedAt: 2026-11-30
 - basyirghifari/trending_topics_id — licença: unknown
 - EliabMena/lab12-topicos2 — licença: unknown
 - quyenhoang0712/K5-L23-Day16-DriveSearch — licença: unknown
+- deepanshu8260/sciagent — licença: unknown
+- ferbisbuildin/TrendHawk — licença: unknown
+- rupaqchetrii/nexora — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
