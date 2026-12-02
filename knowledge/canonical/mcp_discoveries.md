@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1343 total, 405 validados free, 938 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1357 total, 412 validados free, 945 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1343
-createdAt: 2026-12-01
-updatedAt: 2026-12-01
+version: 1357
+createdAt: 2026-12-02
+updatedAt: 2026-12-02
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-01T00:51:58.493Z
-> Total descoberto: 1343 | Validados (HTTP 200 + free): 405 | Pulados (licença paga/enterprise): 938
+> Última execução: 2026-12-02T09:59:36.074Z
+> Total descoberto: 1357 | Validados (HTTP 200 + free): 412 | Pulados (licença paga/enterprise): 945
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -426,6 +426,13 @@ updatedAt: 2026-12-01
 | i-mohit-malik/ros2-jazzy-from-scratch | Python | 0 | MIT | gazebo-harmonic, robotics, ros2 | [repo](https://github.com/i-mohit-malik/ros2-jazzy-from-scratch) |
 | joeoliveimpact/real-reel-skill | Python | 0 | MIT |  | [repo](https://github.com/joeoliveimpact/real-reel-skill) |
 | youssefdahroug/ai-news-topic-classifier | Python | 0 | MIT |  | [repo](https://github.com/youssefdahroug/ai-news-topic-classifier) |
+| AceOfWands/opencode-zookeeper | TypeScript | 0 | MIT |  | [repo](https://github.com/AceOfWands/opencode-zookeeper) |
+| tugkanpilka/topic-scout | TypeScript | 0 | MIT |  | [repo](https://github.com/tugkanpilka/topic-scout) |
+| Arshadiqball/conference-topic-list | Python | 0 | MIT | agent-skills, claude, llm | [repo](https://github.com/Arshadiqball/conference-topic-list) |
+| liuyewang/hotlens-mcp | TypeScript | 0 | MIT | ai-agent, china, claude | [repo](https://github.com/liuyewang/hotlens-mcp) |
+| Zack-evo/gre-issue-practice | Python | 0 | MIT |  | [repo](https://github.com/Zack-evo/gre-issue-practice) |
+| dragonforce2010/roam-power-weekly-review | TypeScript | 0 | MIT | pkm, roam-depot, roam-extension | [repo](https://github.com/dragonforce2010/roam-power-weekly-review) |
+| yier-lau/yier-topic-selection | Python | 0 | MIT | agent-skills, codex, content-creation | [repo](https://github.com/yier-lau/yier-topic-selection) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1367,6 +1374,13 @@ updatedAt: 2026-12-01
 - deepanshu8260/sciagent — licença: unknown
 - ferbisbuildin/TrendHawk — licença: unknown
 - rupaqchetrii/nexora — licença: unknown
+- puzi12138/math-research — licença: unknown
+- nkseth/ai-course-generator — licença: unknown
+- A0zezo/nmf-topic-model — licença: unknown
+- jyv5fhwvft-a11y/topic-scout — licença: unknown
+- joserafaelSH/leetcode-solutions — licença: unknown
+- KAOPUNnawit/lecture-handout-prompt — licença: unknown
+- Riyaz077/VOC-Intelligence — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

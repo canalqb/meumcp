@@ -302,6 +302,20 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-02T09:59:21.726Z | AceOfWands/opencode-zookeeper | 0 | MIT | 200 |
+
+| 2026-12-02T09:59:23.204Z | tugkanpilka/topic-scout | 0 | MIT | 200 |
+
+| 2026-12-02T09:59:26.122Z | Arshadiqball/conference-topic-list | 0 | MIT | 200 |
+
+| 2026-12-02T09:59:27.132Z | liuyewang/hotlens-mcp | 0 | MIT | 200 |
+
+| 2026-12-02T09:59:32.368Z | Zack-evo/gre-issue-practice | 0 | MIT | 200 |
+
+| 2026-12-02T09:59:33.681Z | dragonforce2010/roam-power-weekly-review | 0 | MIT | 200 |
+
+| 2026-12-02T09:59:36.071Z | yier-lau/yier-topic-selection | 0 | MIT | 200 |
+
 | 2026-12-01T00:51:57.292Z | joeoliveimpact/real-reel-skill | 0 | MIT | 200 |
 
 | 2026-12-01T00:51:58.490Z | youssefdahroug/ai-news-topic-classifier | 0 | MIT | 200 |
