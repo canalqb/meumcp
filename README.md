@@ -302,6 +302,10 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-03T14:21:08.134Z | Vibhav-Aggarwal/grounded-or-not | 0 | MIT | 200 |
+
+| 2026-12-03T14:21:09.311Z | shevlyakova-seo/topicpane | 0 | MIT | 200 |
+
 | 2026-12-02T09:59:21.726Z | AceOfWands/opencode-zookeeper | 0 | MIT | 200 |
 
 | 2026-12-02T09:59:23.204Z | tugkanpilka/topic-scout | 0 | MIT | 200 |

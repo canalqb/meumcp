@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1357 total, 412 validados free, 945 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1367 total, 414 validados free, 953 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1357
-createdAt: 2026-12-02
-updatedAt: 2026-12-02
+version: 1367
+createdAt: 2026-12-03
+updatedAt: 2026-12-03
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-02T09:59:36.074Z
-> Total descoberto: 1357 | Validados (HTTP 200 + free): 412 | Pulados (licença paga/enterprise): 945
+> Última execução: 2026-12-03T14:21:18.455Z
+> Total descoberto: 1367 | Validados (HTTP 200 + free): 414 | Pulados (licença paga/enterprise): 953
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -433,6 +433,8 @@ updatedAt: 2026-12-02
 | Zack-evo/gre-issue-practice | Python | 0 | MIT |  | [repo](https://github.com/Zack-evo/gre-issue-practice) |
 | dragonforce2010/roam-power-weekly-review | TypeScript | 0 | MIT | pkm, roam-depot, roam-extension | [repo](https://github.com/dragonforce2010/roam-power-weekly-review) |
 | yier-lau/yier-topic-selection | Python | 0 | MIT | agent-skills, codex, content-creation | [repo](https://github.com/yier-lau/yier-topic-selection) |
+| Vibhav-Aggarwal/grounded-or-not | Python | 0 | MIT |  | [repo](https://github.com/Vibhav-Aggarwal/grounded-or-not) |
+| shevlyakova-seo/topicpane | Python | 0 | MIT |  | [repo](https://github.com/shevlyakova-seo/topicpane) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1381,6 +1383,14 @@ updatedAt: 2026-12-02
 - joserafaelSH/leetcode-solutions — licença: unknown
 - KAOPUNnawit/lecture-handout-prompt — licença: unknown
 - Riyaz077/VOC-Intelligence — licença: unknown
+- fred1433/sourced-comparison-gate — licença: unknown
+- kazmeninc/Spind-and-Speak — licença: unknown
+- amitithub/Runbook-Atlas — licença: unknown
+- roshanannauniv112005-new/student_health_management_app — licença: unknown
+- sergio7174/nexthouserentingDeepAgPythonFAMONGODBSTRIPE — licença: unknown
+- hemasrivarma11/Study_Buddy_AI_Agent — licença: unknown
+- auroradeanna972-cmyk/commonplace — licença: unknown
+- maulizap19-arch/pln-mobile-sentiment-analysis — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
