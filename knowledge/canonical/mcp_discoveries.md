@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1367 total, 414 validados free, 953 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1378 total, 417 validados free, 961 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1367
-createdAt: 2026-12-03
-updatedAt: 2026-12-03
+version: 1378
+createdAt: 2026-12-04
+updatedAt: 2026-12-04
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-03T14:21:18.455Z
-> Total descoberto: 1367 | Validados (HTTP 200 + free): 414 | Pulados (licença paga/enterprise): 953
+> Última execução: 2026-12-04T12:36:13.212Z
+> Total descoberto: 1378 | Validados (HTTP 200 + free): 417 | Pulados (licença paga/enterprise): 961
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -435,6 +435,9 @@ updatedAt: 2026-12-03
 | yier-lau/yier-topic-selection | Python | 0 | MIT | agent-skills, codex, content-creation | [repo](https://github.com/yier-lau/yier-topic-selection) |
 | Vibhav-Aggarwal/grounded-or-not | Python | 0 | MIT |  | [repo](https://github.com/Vibhav-Aggarwal/grounded-or-not) |
 | shevlyakova-seo/topicpane | Python | 0 | MIT |  | [repo](https://github.com/shevlyakova-seo/topicpane) |
+| makseq/konvolut | Python | 0 | Apache-2.0 |  | [repo](https://github.com/makseq/konvolut) |
+| mindfn/hostlet | TypeScript | 1 | MIT |  | [repo](https://github.com/mindfn/hostlet) |
+| yugot-coder/u-kangdanker-the-one-line-laugh-off-2ad8b2c9 | Python | 0 | MIT | ai-agents, bounties, growth | [repo](https://github.com/yugot-coder/u-kangdanker-the-one-line-laugh-off-2ad8b2c9) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1391,6 +1394,14 @@ updatedAt: 2026-12-03
 - hemasrivarma11/Study_Buddy_AI_Agent — licença: unknown
 - auroradeanna972-cmyk/commonplace — licença: unknown
 - maulizap19-arch/pln-mobile-sentiment-analysis — licença: unknown
+- yhonatanb55/smart-topic-finder-omega — licença: unknown
+- JuniHermawan/u-kangdanker-the-one-line-laugh-off-2ad8b2c9 — licença: NOASSERTION
+- madhukola1319/flask-hello — licença: unknown
+- DakerDack/sdmix-domain-generalization-course — licença: unknown
+- smirnoveo1237-design/slides-bot — licença: unknown
+- jayesh-swami/podcast-agent — licença: unknown
+- DevWaleedS/next-dashboard — licença: unknown
+- sanchayata-nayal/ai-study-companion-skills — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

@@ -302,6 +302,12 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-04T12:36:02.558Z | makseq/konvolut | 0 | Apache-2.0 | 200 |
+
+| 2026-12-04T12:36:10.135Z | mindfn/hostlet | 1 | MIT | 200 |
+
+| 2026-12-04T12:36:13.209Z | yugot-coder/u-kangdanker-the-one-line-laugh-off-2ad8b2c9 | 0 | MIT | 200 |
+
 | 2026-12-03T14:21:08.134Z | Vibhav-Aggarwal/grounded-or-not | 0 | MIT | 200 |
 
 | 2026-12-03T14:21:09.311Z | shevlyakova-seo/topicpane | 0 | MIT | 200 |
