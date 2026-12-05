@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1381 total, 418 validados free, 963 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1396 total, 422 validados free, 974 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1381
+version: 1396
 createdAt: 2026-12-05
 updatedAt: 2026-12-05
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-05T05:44:04.641Z
-> Total descoberto: 1381 | Validados (HTTP 200 + free): 418 | Pulados (licença paga/enterprise): 963
+> Última execução: 2026-12-05T19:47:37.009Z
+> Total descoberto: 1396 | Validados (HTTP 200 + free): 422 | Pulados (licença paga/enterprise): 974
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -439,6 +439,10 @@ updatedAt: 2026-12-05
 | mindfn/hostlet | TypeScript | 1 | MIT |  | [repo](https://github.com/mindfn/hostlet) |
 | yugot-coder/u-kangdanker-the-one-line-laugh-off-2ad8b2c9 | Python | 0 | MIT | ai-agents, bounties, growth | [repo](https://github.com/yugot-coder/u-kangdanker-the-one-line-laugh-off-2ad8b2c9) |
 | andrew-myers-collab/sparkplug-decoder-py | Python | 0 | MIT |  | [repo](https://github.com/andrew-myers-collab/sparkplug-decoder-py) |
+| iamdonggun/saved-posts-sorter | Python | 0 | MIT |  | [repo](https://github.com/iamdonggun/saved-posts-sorter) |
+| HunainDanish/faceless-video-maker | Python | 0 | MIT | agent-skills, ai-agents, claude-code | [repo](https://github.com/HunainDanish/faceless-video-maker) |
+| chaseliles/math-lab | TypeScript | 0 | MIT |  | [repo](https://github.com/chaseliles/math-lab) |
+| GreeenG/claude-telegram-connector | Python | 0 | MIT |  | [repo](https://github.com/GreeenG/claude-telegram-connector) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1405,6 +1409,17 @@ updatedAt: 2026-12-05
 - sanchayata-nayal/ai-study-companion-skills — licença: unknown
 - mr-ankit-singh/Python-Tutorial — licença: unknown
 - davis190/investment-topic-bot — licença: unknown
+- mahmoudilyan/allemni — licença: NOASSERTION
+- mliiui2021-cmd/quran-hadith-portal — licença: unknown
+- Pablixk/scientific-writer — licença: unknown
+- Saksham240906/data-analytics-assignment — licença: unknown
+- thetimileyin/bitcoin-rabbit-hole — licença: unknown
+- Aleks2021Aleks/NEXUS-Creator-AI — licença: unknown
+- devanshsharma416/python-interview-lab — licença: unknown
+- OttObottr/soma3x3 — licença: unknown
+- 555aaditya/CP-Solutions — licença: unknown
+- OmarSiaj/secure-iot-messaging — licença: unknown
+- Ashhad1130/symptom-target-networks — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
