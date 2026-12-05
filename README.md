@@ -302,6 +302,8 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-05T05:44:02.571Z | andrew-myers-collab/sparkplug-decoder-py | 0 | MIT | 200 |
+
 | 2026-12-04T12:36:02.558Z | makseq/konvolut | 0 | Apache-2.0 | 200 |
 
 | 2026-12-04T12:36:10.135Z | mindfn/hostlet | 1 | MIT | 200 |

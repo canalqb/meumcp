@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1378 total, 417 validados free, 961 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1381 total, 418 validados free, 963 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1378
-createdAt: 2026-12-04
-updatedAt: 2026-12-04
+version: 1381
+createdAt: 2026-12-05
+updatedAt: 2026-12-05
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-04T12:36:13.212Z
-> Total descoberto: 1378 | Validados (HTTP 200 + free): 417 | Pulados (licença paga/enterprise): 961
+> Última execução: 2026-12-05T05:44:04.641Z
+> Total descoberto: 1381 | Validados (HTTP 200 + free): 418 | Pulados (licença paga/enterprise): 963
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -438,6 +438,7 @@ updatedAt: 2026-12-04
 | makseq/konvolut | Python | 0 | Apache-2.0 |  | [repo](https://github.com/makseq/konvolut) |
 | mindfn/hostlet | TypeScript | 1 | MIT |  | [repo](https://github.com/mindfn/hostlet) |
 | yugot-coder/u-kangdanker-the-one-line-laugh-off-2ad8b2c9 | Python | 0 | MIT | ai-agents, bounties, growth | [repo](https://github.com/yugot-coder/u-kangdanker-the-one-line-laugh-off-2ad8b2c9) |
+| andrew-myers-collab/sparkplug-decoder-py | Python | 0 | MIT |  | [repo](https://github.com/andrew-myers-collab/sparkplug-decoder-py) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1402,6 +1403,8 @@ updatedAt: 2026-12-04
 - jayesh-swami/podcast-agent — licença: unknown
 - DevWaleedS/next-dashboard — licença: unknown
 - sanchayata-nayal/ai-study-companion-skills — licença: unknown
+- mr-ankit-singh/Python-Tutorial — licença: unknown
+- davis190/investment-topic-bot — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
