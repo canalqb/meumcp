@@ -302,6 +302,18 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-06T19:46:45.264Z | sdeystack/learn-anything-eli5 | 0 | MIT | 200 |
+
+| 2026-12-06T19:46:47.795Z | loning/l4h-ci-57-topic-acceptance | 0 | Apache-2.0 | 200 |
+
+| 2026-12-06T19:46:49.599Z | amitbaz/brosplain | 0 | MIT | 200 |
+
+| 2026-12-06T19:46:51.297Z | Tarun070/pyq-radar | 0 | MIT | 200 |
+
+| 2026-12-06T19:46:53.261Z | Balajiig/CloneMotion | 0 | MIT | 200 |
+
+| 2026-12-06T19:46:54.180Z | rayhan354/wavesline-irl | 0 | MIT | 200 |
+
 | 2026-12-05T19:47:24.013Z | iamdonggun/saved-posts-sorter | 0 | MIT | 200 |
 
 | 2026-12-05T19:47:24.911Z | HunainDanish/faceless-video-maker | 0 | MIT | 200 |
