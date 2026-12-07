@@ -302,6 +302,10 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-07T05:50:44.626Z | theluckystrike/ukhsa-public-health-epidemiology-mcp | 0 | MIT | 200 |
+
+| 2026-12-07T05:50:49.469Z | Vaibhav007-star/research-paper-assistant | 0 | MIT | 200 |
+
 | 2026-12-06T19:46:45.264Z | sdeystack/learn-anything-eli5 | 0 | MIT | 200 |
 
 | 2026-12-06T19:46:47.795Z | loning/l4h-ci-57-topic-acceptance | 0 | Apache-2.0 | 200 |

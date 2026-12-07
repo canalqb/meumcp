@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1410 total, 428 validados free, 982 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1417 total, 430 validados free, 987 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1410
-createdAt: 2026-12-06
-updatedAt: 2026-12-06
+version: 1417
+createdAt: 2026-12-07
+updatedAt: 2026-12-07
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-06T19:46:54.183Z
-> Total descoberto: 1410 | Validados (HTTP 200 + free): 428 | Pulados (licença paga/enterprise): 982
+> Última execução: 2026-12-07T05:50:49.470Z
+> Total descoberto: 1417 | Validados (HTTP 200 + free): 430 | Pulados (licença paga/enterprise): 987
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -449,6 +449,8 @@ updatedAt: 2026-12-06
 | Tarun070/pyq-radar | Python | 0 | MIT |  | [repo](https://github.com/Tarun070/pyq-radar) |
 | Balajiig/CloneMotion | Python | 0 | MIT |  | [repo](https://github.com/Balajiig/CloneMotion) |
 | rayhan354/wavesline-irl | TypeScript | 0 | MIT |  | [repo](https://github.com/rayhan354/wavesline-irl) |
+| theluckystrike/ukhsa-public-health-epidemiology-mcp | TypeScript | 0 | MIT |  | [repo](https://github.com/theluckystrike/ukhsa-public-health-epidemiology-mcp) |
+| Vaibhav007-star/research-paper-assistant | Python | 0 | MIT |  | [repo](https://github.com/Vaibhav007-star/research-paper-assistant) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1434,6 +1436,11 @@ updatedAt: 2026-12-06
 - ayushi857-dev/SIH-2026-Problem-Catalogue-Intelligence — licença: unknown
 - rfernandesdasilva/image-to-text-retrieval-cap6411-topic18 — licença: unknown
 - Shubhikapradeep/ML-ESA-prep — licença: unknown
+- wenmenxixing/cs4620j-rl-final-projects — licença: unknown
+- Abdullahccgdq/live-topic-clipper — licença: unknown
+- KimRasak/ccfa-research-kit — licença: unknown
+- izzitech/youtube-unbait — licença: unknown
+- Navitha456/CrewAI_project — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
