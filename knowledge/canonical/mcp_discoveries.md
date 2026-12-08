@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1422 total, 433 validados free, 989 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1429 total, 434 validados free, 995 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1422
+version: 1429
 createdAt: 2026-12-08
 updatedAt: 2026-12-08
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-08T01:07:46.725Z
-> Total descoberto: 1422 | Validados (HTTP 200 + free): 433 | Pulados (licença paga/enterprise): 989
+> Última execução: 2026-12-08T22:57:55.938Z
+> Total descoberto: 1429 | Validados (HTTP 200 + free): 434 | Pulados (licença paga/enterprise): 995
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -454,6 +454,7 @@ updatedAt: 2026-12-08
 | recjustin7-collab/Get_X_Favorites | Python | 0 | MIT |  | [repo](https://github.com/recjustin7-collab/Get_X_Favorites) |
 | iktorkosyak/abiextract | Python | 0 | MIT | abi, cli, ethereum | [repo](https://github.com/iktorkosyak/abiextract) |
 | Mamoo85/nih-grants-awarded-python | Python | 0 | MIT | apify, apify-actor, biotech | [repo](https://github.com/Mamoo85/nih-grants-awarded-python) |
+| sathvik-gorle/video-studio | Python | 0 | MIT | claude-code, explainer-video, local-first | [repo](https://github.com/sathvik-gorle/video-studio) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1446,6 +1447,12 @@ updatedAt: 2026-12-08
 - Navitha456/CrewAI_project — licença: unknown
 - ErickGlow/live-translator — licença: unknown
 - lerelerele/youtube-automation-network — licença: AGPL-3.0
+- KaliutaKseniia/retrieval-rank-audit — licença: unknown
+- syedashirahmed999/Problems-Solved — licença: unknown
+- smllborne/studyshelf — licença: unknown
+- DEV-POUYA/Sudo-Exam-Generator — licença: unknown
+- LuisBrescia/grupo19_topicos1_pucia — licença: unknown
+- kyleseelman/sys1-interactive-topics — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
