@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1417 total, 430 validados free, 987 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1422 total, 433 validados free, 989 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1417
-createdAt: 2026-12-07
-updatedAt: 2026-12-07
+version: 1422
+createdAt: 2026-12-08
+updatedAt: 2026-12-08
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-07T05:50:49.470Z
-> Total descoberto: 1417 | Validados (HTTP 200 + free): 430 | Pulados (licença paga/enterprise): 987
+> Última execução: 2026-12-08T01:07:46.725Z
+> Total descoberto: 1422 | Validados (HTTP 200 + free): 433 | Pulados (licença paga/enterprise): 989
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -451,6 +451,9 @@ updatedAt: 2026-12-07
 | rayhan354/wavesline-irl | TypeScript | 0 | MIT |  | [repo](https://github.com/rayhan354/wavesline-irl) |
 | theluckystrike/ukhsa-public-health-epidemiology-mcp | TypeScript | 0 | MIT |  | [repo](https://github.com/theluckystrike/ukhsa-public-health-epidemiology-mcp) |
 | Vaibhav007-star/research-paper-assistant | Python | 0 | MIT |  | [repo](https://github.com/Vaibhav007-star/research-paper-assistant) |
+| recjustin7-collab/Get_X_Favorites | Python | 0 | MIT |  | [repo](https://github.com/recjustin7-collab/Get_X_Favorites) |
+| iktorkosyak/abiextract | Python | 0 | MIT | abi, cli, ethereum | [repo](https://github.com/iktorkosyak/abiextract) |
+| Mamoo85/nih-grants-awarded-python | Python | 0 | MIT | apify, apify-actor, biotech | [repo](https://github.com/Mamoo85/nih-grants-awarded-python) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1441,6 +1444,8 @@ updatedAt: 2026-12-07
 - KimRasak/ccfa-research-kit — licença: unknown
 - izzitech/youtube-unbait — licença: unknown
 - Navitha456/CrewAI_project — licença: unknown
+- ErickGlow/live-translator — licença: unknown
+- lerelerele/youtube-automation-network — licença: AGPL-3.0
 
 ## MCPs inválidos (HTTP != 200)
 

@@ -20436,5 +20436,86 @@
     "validated_at": "2026-12-07T05:50:49.469Z",
     "topics": [],
     "readme_absorbed": "Vaibhav007-star/research-paper-assistant"
+  },
+  {
+    "id": 1487782559,
+    "full_name": "recjustin7-collab/Get_X_Favorites",
+    "url": "https://github.com/recjustin7-collab/Get_X_Favorites",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-08T01:07:43.065Z",
+    "topics": [],
+    "readme_absorbed": "recjustin7-collab/Get_X_Favorites"
+  },
+  {
+    "id": 1487776685,
+    "full_name": "ErickGlow/live-translator",
+    "url": "https://github.com/ErickGlow/live-translator",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-08T01:07:44.160Z",
+    "topics": [],
+    "readme_absorbed": "ErickGlow/live-translator"
+  },
+  {
+    "id": 1487757865,
+    "full_name": "iktorkosyak/abiextract",
+    "url": "https://github.com/iktorkosyak/abiextract",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-08T01:07:45.055Z",
+    "topics": [
+      "abi",
+      "cli",
+      "ethereum",
+      "selectors",
+      "sqlite"
+    ],
+    "readme_absorbed": "iktorkosyak/abiextract"
+  },
+  {
+    "id": 1487739756,
+    "full_name": "Mamoo85/nih-grants-awarded-python",
+    "url": "https://github.com/Mamoo85/nih-grants-awarded-python",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-08T01:07:45.991Z",
+    "topics": [
+      "apify",
+      "apify-actor",
+      "biotech",
+      "life-sciences",
+      "nih",
+      "nih-reporter",
+      "open-data",
+      "python",
+      "research-grants"
+    ],
+    "readme_absorbed": "Mamoo85/nih-grants-awarded-python"
+  },
+  {
+    "id": 1487719347,
+    "full_name": "lerelerele/youtube-automation-network",
+    "url": "https://github.com/lerelerele/youtube-automation-network",
+    "language": "Python",
+    "stars": 0,
+    "license": "AGPL-3.0",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-08T01:07:46.722Z",
+    "topics": [],
+    "readme_absorbed": "lerelerele/youtube-automation-network"
   }
 ]
