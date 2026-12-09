@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1429 total, 434 validados free, 995 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1443 total, 435 validados free, 1008 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1429
-createdAt: 2026-12-08
-updatedAt: 2026-12-08
+version: 1443
+createdAt: 2026-12-09
+updatedAt: 2026-12-09
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-08T22:57:55.938Z
-> Total descoberto: 1429 | Validados (HTTP 200 + free): 434 | Pulados (licença paga/enterprise): 995
+> Última execução: 2026-12-09T09:11:18.513Z
+> Total descoberto: 1443 | Validados (HTTP 200 + free): 435 | Pulados (licença paga/enterprise): 1008
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -455,6 +455,7 @@ updatedAt: 2026-12-08
 | iktorkosyak/abiextract | Python | 0 | MIT | abi, cli, ethereum | [repo](https://github.com/iktorkosyak/abiextract) |
 | Mamoo85/nih-grants-awarded-python | Python | 0 | MIT | apify, apify-actor, biotech | [repo](https://github.com/Mamoo85/nih-grants-awarded-python) |
 | sathvik-gorle/video-studio | Python | 0 | MIT | claude-code, explainer-video, local-first | [repo](https://github.com/sathvik-gorle/video-studio) |
+| jedi-knights/holocron-ui | TypeScript | 0 | MIT |  | [repo](https://github.com/jedi-knights/holocron-ui) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1453,6 +1454,19 @@ updatedAt: 2026-12-08
 - DEV-POUYA/Sudo-Exam-Generator — licença: unknown
 - LuisBrescia/grupo19_topicos1_pucia — licença: unknown
 - kyleseelman/sys1-interactive-topics — licença: unknown
+- chtakyol/learning-api — licença: unknown
+- Joenish2006/Robot-Mission-Control-using-ROS-2-Topics-Services-and-Actions — licença: unknown
+- Rizky28eka/opinia — licença: unknown
+- hahelyzzang/26-1_game_studies — licença: unknown
+- shabdvyas/exam-countdown-timer — licença: unknown
+- Sharley-26/OperationResQ---An-army-emergency-response-system — licença: unknown
+- cyfully/topic4-length-preference — licença: unknown
+- saigaikwad-11/LeetCode-DSA-Playlist — licença: unknown
+- balaepam26/python_etl_projects — licença: unknown
+- vignitha1/AI-Lecture-Study-Assistant — licença: unknown
+- BenjaminKobjolke/video-topic-indexer — licença: unknown
+- zcyrl/past-paper-classifier — licença: unknown
+- Physica66/BUET-CSE-study-tracker — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
