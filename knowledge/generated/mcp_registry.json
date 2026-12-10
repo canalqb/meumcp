@@ -20800,5 +20800,44 @@
     "validated_at": "2026-12-09T09:11:18.510Z",
     "topics": [],
     "readme_absorbed": "Physica66/BUET-CSE-study-tracker"
+  },
+  {
+    "id": 1490649481,
+    "full_name": "mcarrizosa44/job_scout",
+    "url": "https://github.com/mcarrizosa44/job_scout",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-10T02:12:29.854Z",
+    "topics": [],
+    "readme_absorbed": "mcarrizosa44/job_scout"
+  },
+  {
+    "id": 1490643914,
+    "full_name": "ProtatoCode/video-explainer",
+    "url": "https://github.com/ProtatoCode/video-explainer",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-10T02:12:30.786Z",
+    "topics": [],
+    "readme_absorbed": "ProtatoCode/video-explainer"
+  },
+  {
+    "id": 1490623229,
+    "full_name": "laxmipatil20/STUDY-BUDDY",
+    "url": "https://github.com/laxmipatil20/STUDY-BUDDY",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-10T02:12:31.784Z",
+    "topics": [],
+    "readme_absorbed": null
   }
 ]

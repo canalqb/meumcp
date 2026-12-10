@@ -302,6 +302,8 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-10T02:12:30.786Z | ProtatoCode/video-explainer | 0 | MIT | 200 |
+
 | 2026-12-09T09:11:07.737Z | jedi-knights/holocron-ui | 0 | MIT | 200 |
 
 | 2026-12-08T22:57:53.851Z | sathvik-gorle/video-studio | 0 | MIT | 200 |
