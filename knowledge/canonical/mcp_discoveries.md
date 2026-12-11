@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1446 total, 436 validados free, 1010 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1456 total, 439 validados free, 1017 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1446
-createdAt: 2026-12-10
-updatedAt: 2026-12-10
+version: 1456
+createdAt: 2026-12-11
+updatedAt: 2026-12-11
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-10T02:12:31.787Z
-> Total descoberto: 1446 | Validados (HTTP 200 + free): 436 | Pulados (licença paga/enterprise): 1010
+> Última execução: 2026-12-11T05:09:12.855Z
+> Total descoberto: 1456 | Validados (HTTP 200 + free): 439 | Pulados (licença paga/enterprise): 1017
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -457,6 +457,9 @@ updatedAt: 2026-12-10
 | sathvik-gorle/video-studio | Python | 0 | MIT | claude-code, explainer-video, local-first | [repo](https://github.com/sathvik-gorle/video-studio) |
 | jedi-knights/holocron-ui | TypeScript | 0 | MIT |  | [repo](https://github.com/jedi-knights/holocron-ui) |
 | ProtatoCode/video-explainer | Python | 0 | MIT |  | [repo](https://github.com/ProtatoCode/video-explainer) |
+| tao-lk/pylda | Python | 0 | LGPL-2.1 | gensim, latent-dirichlet-allocation, lda | [repo](https://github.com/tao-lk/pylda) |
+| Rysopanha-Lim-developer/flash-sale-system-backend | TypeScript | 0 | MIT |  | [repo](https://github.com/Rysopanha-Lim-developer/flash-sale-system-backend) |
+| CaiJichang212/github-readme-writer | Python | 0 | MIT | ai-agent, antigravity, antigravity-plugin | [repo](https://github.com/CaiJichang212/github-readme-writer) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1470,6 +1473,13 @@ updatedAt: 2026-12-10
 - Physica66/BUET-CSE-study-tracker — licença: unknown
 - mcarrizosa44/job_scout — licença: unknown
 - laxmipatil20/STUDY-BUDDY — licença: unknown
+- ankitsoc/outer-space-video-topic — licença: unknown
+- SherryFang1207/DSA-Distilled — licença: unknown
+- Vamshikrishnamc/RESEARCH-PAPER-SUMMARIZER — licença: unknown
+- Harsh251005/data-structures-and-algorithms — licença: unknown
+- megnanaidu/LeaseSummaryTool — licença: unknown
+- easysir10/hot-topic-video — licença: unknown
+- reecegerhart/CST435Topic7 — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

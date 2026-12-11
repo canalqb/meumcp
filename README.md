@@ -302,6 +302,12 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-11T05:09:05.205Z | tao-lk/pylda | 0 | LGPL-2.1 | 200 |
+
+| 2026-12-11T05:09:08.082Z | Rysopanha-Lim-developer/flash-sale-system-backend | 0 | MIT | 200 |
+
+| 2026-12-11T05:09:12.852Z | CaiJichang212/github-readme-writer | 0 | MIT | 200 |
+
 | 2026-12-10T02:12:30.786Z | ProtatoCode/video-explainer | 0 | MIT | 200 |
 
 | 2026-12-09T09:11:07.737Z | jedi-knights/holocron-ui | 0 | MIT | 200 |
