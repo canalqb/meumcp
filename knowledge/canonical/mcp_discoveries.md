@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1456 total, 439 validados free, 1017 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1462 total, 444 validados free, 1018 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1456
-createdAt: 2026-12-11
-updatedAt: 2026-12-11
+version: 1462
+createdAt: 2026-12-12
+updatedAt: 2026-12-12
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-11T05:09:12.855Z
-> Total descoberto: 1456 | Validados (HTTP 200 + free): 439 | Pulados (licença paga/enterprise): 1017
+> Última execução: 2026-12-12T04:58:47.780Z
+> Total descoberto: 1462 | Validados (HTTP 200 + free): 444 | Pulados (licença paga/enterprise): 1018
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -460,6 +460,11 @@ updatedAt: 2026-12-11
 | tao-lk/pylda | Python | 0 | LGPL-2.1 | gensim, latent-dirichlet-allocation, lda | [repo](https://github.com/tao-lk/pylda) |
 | Rysopanha-Lim-developer/flash-sale-system-backend | TypeScript | 0 | MIT |  | [repo](https://github.com/Rysopanha-Lim-developer/flash-sale-system-backend) |
 | CaiJichang212/github-readme-writer | Python | 0 | MIT | ai-agent, antigravity, antigravity-plugin | [repo](https://github.com/CaiJichang212/github-readme-writer) |
+| zuxylopq/genlayer-sentiment-oracle | Python | 0 | MIT |  | [repo](https://github.com/zuxylopq/genlayer-sentiment-oracle) |
+| taobinxian/im-copilot | Python | 0 | MIT |  | [repo](https://github.com/taobinxian/im-copilot) |
+| nitigyacse-rgb/Student-Resume-Analyzer | Python | 0 | MIT |  | [repo](https://github.com/nitigyacse-rgb/Student-Resume-Analyzer) |
+| Diwxvfx/Haku-AI | Python | 0 | MIT |  | [repo](https://github.com/Diwxvfx/Haku-AI) |
+| wilsonceron/short-text-topic-modeling | Python | 0 | MIT |  | [repo](https://github.com/wilsonceron/short-text-topic-modeling) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1480,6 +1485,7 @@ updatedAt: 2026-12-11
 - megnanaidu/LeaseSummaryTool — licença: unknown
 - easysir10/hot-topic-video — licença: unknown
 - reecegerhart/CST435Topic7 — licença: unknown
+- looooown2006/huawei-cloud-grow-daily — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

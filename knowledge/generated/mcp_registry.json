@@ -20997,5 +20997,83 @@
       "spdx-license"
     ],
     "readme_absorbed": "CaiJichang212/github-readme-writer"
+  },
+  {
+    "id": 1493503436,
+    "full_name": "zuxylopq/genlayer-sentiment-oracle",
+    "url": "https://github.com/zuxylopq/genlayer-sentiment-oracle",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-12T04:58:43.038Z",
+    "topics": [],
+    "readme_absorbed": "zuxylopq/genlayer-sentiment-oracle"
+  },
+  {
+    "id": 1493476518,
+    "full_name": "taobinxian/im-copilot",
+    "url": "https://github.com/taobinxian/im-copilot",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-12T04:58:44.064Z",
+    "topics": [],
+    "readme_absorbed": "taobinxian/im-copilot"
+  },
+  {
+    "id": 1493475875,
+    "full_name": "nitigyacse-rgb/Student-Resume-Analyzer",
+    "url": "https://github.com/nitigyacse-rgb/Student-Resume-Analyzer",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-12T04:58:45.032Z",
+    "topics": [],
+    "readme_absorbed": "nitigyacse-rgb/Student-Resume-Analyzer"
+  },
+  {
+    "id": 1492919358,
+    "full_name": "looooown2006/huawei-cloud-grow-daily",
+    "url": "https://github.com/looooown2006/huawei-cloud-grow-daily",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-12T04:58:45.926Z",
+    "topics": [],
+    "readme_absorbed": "looooown2006/huawei-cloud-grow-daily"
+  },
+  {
+    "id": 1493388695,
+    "full_name": "Diwxvfx/Haku-AI",
+    "url": "https://github.com/Diwxvfx/Haku-AI",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-12T04:58:46.859Z",
+    "topics": [],
+    "readme_absorbed": "Diwxvfx/Haku-AI"
+  },
+  {
+    "id": 1493423892,
+    "full_name": "wilsonceron/short-text-topic-modeling",
+    "url": "https://github.com/wilsonceron/short-text-topic-modeling",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-12T04:58:47.776Z",
+    "topics": [],
+    "readme_absorbed": "wilsonceron/short-text-topic-modeling"
   }
 ]

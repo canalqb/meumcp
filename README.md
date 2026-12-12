@@ -302,6 +302,16 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-12T04:58:43.038Z | zuxylopq/genlayer-sentiment-oracle | 0 | MIT | 200 |
+
+| 2026-12-12T04:58:44.064Z | taobinxian/im-copilot | 0 | MIT | 200 |
+
+| 2026-12-12T04:58:45.032Z | nitigyacse-rgb/Student-Resume-Analyzer | 0 | MIT | 200 |
+
+| 2026-12-12T04:58:46.859Z | Diwxvfx/Haku-AI | 0 | MIT | 200 |
+
+| 2026-12-12T04:58:47.776Z | wilsonceron/short-text-topic-modeling | 0 | MIT | 200 |
+
 | 2026-12-11T05:09:05.205Z | tao-lk/pylda | 0 | LGPL-2.1 | 200 |
 
 | 2026-12-11T05:09:08.082Z | Rysopanha-Lim-developer/flash-sale-system-backend | 0 | MIT | 200 |
