@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1462 total, 444 validados free, 1018 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1470 total, 446 validados free, 1024 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1462
-createdAt: 2026-12-12
-updatedAt: 2026-12-12
+version: 1470
+createdAt: 2026-12-13
+updatedAt: 2026-12-13
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-12T04:58:47.780Z
-> Total descoberto: 1462 | Validados (HTTP 200 + free): 444 | Pulados (licença paga/enterprise): 1018
+> Última execução: 2026-12-13T03:46:43.746Z
+> Total descoberto: 1470 | Validados (HTTP 200 + free): 446 | Pulados (licença paga/enterprise): 1024
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -465,6 +465,8 @@ updatedAt: 2026-12-12
 | nitigyacse-rgb/Student-Resume-Analyzer | Python | 0 | MIT |  | [repo](https://github.com/nitigyacse-rgb/Student-Resume-Analyzer) |
 | Diwxvfx/Haku-AI | Python | 0 | MIT |  | [repo](https://github.com/Diwxvfx/Haku-AI) |
 | wilsonceron/short-text-topic-modeling | Python | 0 | MIT |  | [repo](https://github.com/wilsonceron/short-text-topic-modeling) |
+| bitscoid/bits-narasi | Python | 0 | MIT | agent-skills, ai-agent, ai-studio | [repo](https://github.com/bitscoid/bits-narasi) |
+| mmc-cube/ai-trend-radar | TypeScript | 0 | GPL-3.0 |  | [repo](https://github.com/mmc-cube/ai-trend-radar) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1486,6 +1488,12 @@ updatedAt: 2026-12-12
 - easysir10/hot-topic-video — licença: unknown
 - reecegerhart/CST435Topic7 — licença: unknown
 - looooown2006/huawei-cloud-grow-daily — licença: unknown
+- insightLegion/indic-legislative-research — licença: unknown
+- burgerdaging/SpecialTopicsDS — licença: unknown
+- ASHTOW2102/TRENDING_TOPICS_AGENTS — licença: unknown
+- Mekurukuto/TopicFinder — licença: unknown
+- mzeeshanaltaf/ai-quest — licença: unknown
+- sparkcsj/topic-lab — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

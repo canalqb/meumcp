@@ -302,6 +302,10 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-13T03:46:37.501Z | bitscoid/bits-narasi | 0 | MIT | 200 |
+
+| 2026-12-13T03:46:43.743Z | mmc-cube/ai-trend-radar | 0 | GPL-3.0 | 200 |
+
 | 2026-12-12T04:58:43.038Z | zuxylopq/genlayer-sentiment-oracle | 0 | MIT | 200 |
 
 | 2026-12-12T04:58:44.064Z | taobinxian/im-copilot | 0 | MIT | 200 |
