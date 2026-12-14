@@ -302,6 +302,14 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-14T03:05:52.889Z | nathanxli/study-drills-skill | 0 | MIT | 200 |
+
+| 2026-12-14T03:05:53.828Z | Sobicus/content-agent | 0 | MIT | 200 |
+
+| 2026-12-14T03:05:54.815Z | qinkanchuan-spec/video-studio | 0 | MIT | 200 |
+
+| 2026-12-14T03:05:58.008Z | dominiclau2002/news-agent | 0 | MIT | 200 |
+
 | 2026-12-13T03:46:37.501Z | bitscoid/bits-narasi | 0 | MIT | 200 |
 
 | 2026-12-13T03:46:43.743Z | mmc-cube/ai-trend-radar | 0 | GPL-3.0 | 200 |

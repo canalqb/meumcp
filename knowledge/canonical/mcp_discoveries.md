@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1470 total, 446 validados free, 1024 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1478 total, 450 validados free, 1028 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1470
-createdAt: 2026-12-13
-updatedAt: 2026-12-13
+version: 1478
+createdAt: 2026-12-14
+updatedAt: 2026-12-14
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-13T03:46:43.746Z
-> Total descoberto: 1470 | Validados (HTTP 200 + free): 446 | Pulados (licença paga/enterprise): 1024
+> Última execução: 2026-12-14T03:05:58.981Z
+> Total descoberto: 1478 | Validados (HTTP 200 + free): 450 | Pulados (licença paga/enterprise): 1028
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -467,6 +467,10 @@ updatedAt: 2026-12-13
 | wilsonceron/short-text-topic-modeling | Python | 0 | MIT |  | [repo](https://github.com/wilsonceron/short-text-topic-modeling) |
 | bitscoid/bits-narasi | Python | 0 | MIT | agent-skills, ai-agent, ai-studio | [repo](https://github.com/bitscoid/bits-narasi) |
 | mmc-cube/ai-trend-radar | TypeScript | 0 | GPL-3.0 |  | [repo](https://github.com/mmc-cube/ai-trend-radar) |
+| nathanxli/study-drills-skill | Python | 0 | MIT |  | [repo](https://github.com/nathanxli/study-drills-skill) |
+| Sobicus/content-agent | TypeScript | 0 | MIT |  | [repo](https://github.com/Sobicus/content-agent) |
+| qinkanchuan-spec/video-studio | Python | 0 | MIT |  | [repo](https://github.com/qinkanchuan-spec/video-studio) |
+| dominiclau2002/news-agent | Python | 0 | MIT |  | [repo](https://github.com/dominiclau2002/news-agent) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1494,6 +1498,10 @@ updatedAt: 2026-12-13
 - Mekurukuto/TopicFinder — licença: unknown
 - mzeeshanaltaf/ai-quest — licença: unknown
 - sparkcsj/topic-lab — licença: unknown
+- noahkr1337/rapport — licença: unknown
+- Abdullahccgdq/live-topic-clipper-workbuddy — licença: unknown
+- socio000/pharma-geo-analyzer — licença: unknown
+- z-geng-z/topic-heat-analysis — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
