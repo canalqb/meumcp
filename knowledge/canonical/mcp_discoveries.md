@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1478 total, 450 validados free, 1028 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1488 total, 452 validados free, 1036 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1478
-createdAt: 2026-12-14
-updatedAt: 2026-12-14
+version: 1488
+createdAt: 2026-12-15
+updatedAt: 2026-12-15
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-14T03:05:58.981Z
-> Total descoberto: 1478 | Validados (HTTP 200 + free): 450 | Pulados (licença paga/enterprise): 1028
+> Última execução: 2026-12-15T09:21:29.363Z
+> Total descoberto: 1488 | Validados (HTTP 200 + free): 452 | Pulados (licença paga/enterprise): 1036
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -471,6 +471,8 @@ updatedAt: 2026-12-14
 | Sobicus/content-agent | TypeScript | 0 | MIT |  | [repo](https://github.com/Sobicus/content-agent) |
 | qinkanchuan-spec/video-studio | Python | 0 | MIT |  | [repo](https://github.com/qinkanchuan-spec/video-studio) |
 | dominiclau2002/news-agent | Python | 0 | MIT |  | [repo](https://github.com/dominiclau2002/news-agent) |
+| Dodai0419/course-book-pair | Python | 0 | MIT | claude-code, codex, education | [repo](https://github.com/Dodai0419/course-book-pair) |
+| Crawlora-org/crawlora-threads | Python | 0 | MIT |  | [repo](https://github.com/Crawlora-org/crawlora-threads) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1502,6 +1504,14 @@ updatedAt: 2026-12-14
 - Abdullahccgdq/live-topic-clipper-workbuddy — licença: unknown
 - socio000/pharma-geo-analyzer — licença: unknown
 - z-geng-z/topic-heat-analysis — licença: unknown
+- 0Ahmad0/telegram-quiz-scheduler — licença: unknown
+- efbfork/efb-chat-digest-middleware — licença: unknown
+- arpityadav-bst/diorama-studio — licença: unknown
+- Gotion1010/xhs-topic-radar — licença: unknown
+- koushikbabu194-bot/Smart_Exam — licença: unknown
+- panguloNORGE/bid-event-lab — licença: unknown
+- zuoa/yuka — licença: unknown
+- Sotelo1789/spoiler-shield — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

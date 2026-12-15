@@ -302,6 +302,10 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-15T09:21:21.529Z | Dodai0419/course-book-pair | 0 | MIT | 200 |
+
+| 2026-12-15T09:21:26.275Z | Crawlora-org/crawlora-threads | 0 | MIT | 200 |
+
 | 2026-12-14T03:05:52.889Z | nathanxli/study-drills-skill | 0 | MIT | 200 |
 
 | 2026-12-14T03:05:53.828Z | Sobicus/content-agent | 0 | MIT | 200 |
