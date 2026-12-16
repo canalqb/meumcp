@@ -21433,5 +21433,57 @@
       "typescript"
     ],
     "readme_absorbed": "Sotelo1789/spoiler-shield"
+  },
+  {
+    "id": 1498157067,
+    "full_name": "mhambaryann/apex_bot",
+    "url": "https://github.com/mhambaryann/apex_bot",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-16T05:29:58.738Z",
+    "topics": [],
+    "readme_absorbed": "mhambaryann/apex_bot"
+  },
+  {
+    "id": 1497864132,
+    "full_name": "kmtalha/research-agent-skills",
+    "url": "https://github.com/kmtalha/research-agent-skills",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-16T05:29:59.825Z",
+    "topics": [],
+    "readme_absorbed": "kmtalha/research-agent-skills"
+  },
+  {
+    "id": 1498727551,
+    "full_name": "AI-Observor/obs-talk-studio",
+    "url": "https://github.com/AI-Observor/obs-talk-studio",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-16T05:30:01.015Z",
+    "topics": [],
+    "readme_absorbed": "AI-Observor/obs-talk-studio"
+  },
+  {
+    "id": 1498544391,
+    "full_name": "g1h1o1s1t/cyber-study-podcast-feed",
+    "url": "https://github.com/g1h1o1s1t/cyber-study-podcast-feed",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-16T05:30:02.351Z",
+    "topics": [],
+    "readme_absorbed": "g1h1o1s1t/cyber-study-podcast-feed"
   }
 ]

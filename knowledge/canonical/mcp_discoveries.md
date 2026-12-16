@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1488 total, 452 validados free, 1036 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1492 total, 454 validados free, 1038 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1488
-createdAt: 2026-12-15
-updatedAt: 2026-12-15
+version: 1492
+createdAt: 2026-12-16
+updatedAt: 2026-12-16
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-15T09:21:29.363Z
-> Total descoberto: 1488 | Validados (HTTP 200 + free): 452 | Pulados (licença paga/enterprise): 1036
+> Última execução: 2026-12-16T05:30:02.353Z
+> Total descoberto: 1492 | Validados (HTTP 200 + free): 454 | Pulados (licença paga/enterprise): 1038
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -473,6 +473,8 @@ updatedAt: 2026-12-15
 | dominiclau2002/news-agent | Python | 0 | MIT |  | [repo](https://github.com/dominiclau2002/news-agent) |
 | Dodai0419/course-book-pair | Python | 0 | MIT | claude-code, codex, education | [repo](https://github.com/Dodai0419/course-book-pair) |
 | Crawlora-org/crawlora-threads | Python | 0 | MIT |  | [repo](https://github.com/Crawlora-org/crawlora-threads) |
+| kmtalha/research-agent-skills | Python | 0 | MIT |  | [repo](https://github.com/kmtalha/research-agent-skills) |
+| AI-Observor/obs-talk-studio | TypeScript | 0 | MIT |  | [repo](https://github.com/AI-Observor/obs-talk-studio) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1512,6 +1514,8 @@ updatedAt: 2026-12-15
 - panguloNORGE/bid-event-lab — licença: unknown
 - zuoa/yuka — licença: unknown
 - Sotelo1789/spoiler-shield — licença: unknown
+- mhambaryann/apex_bot — licença: unknown
+- g1h1o1s1t/cyber-study-podcast-feed — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

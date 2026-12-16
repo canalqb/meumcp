@@ -302,6 +302,10 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-16T05:29:59.825Z | kmtalha/research-agent-skills | 0 | MIT | 200 |
+
+| 2026-12-16T05:30:01.015Z | AI-Observor/obs-talk-studio | 0 | MIT | 200 |
+
 | 2026-12-15T09:21:21.529Z | Dodai0419/course-book-pair | 0 | MIT | 200 |
 
 | 2026-12-15T09:21:26.275Z | Crawlora-org/crawlora-threads | 0 | MIT | 200 |
