@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1492 total, 454 validados free, 1038 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1498 total, 455 validados free, 1043 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1492
+version: 1498
 createdAt: 2026-12-16
 updatedAt: 2026-12-16
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-16T05:30:02.353Z
-> Total descoberto: 1492 | Validados (HTTP 200 + free): 454 | Pulados (licença paga/enterprise): 1038
+> Última execução: 2026-12-16T20:42:19.385Z
+> Total descoberto: 1498 | Validados (HTTP 200 + free): 455 | Pulados (licença paga/enterprise): 1043
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -475,6 +475,7 @@ updatedAt: 2026-12-16
 | Crawlora-org/crawlora-threads | Python | 0 | MIT |  | [repo](https://github.com/Crawlora-org/crawlora-threads) |
 | kmtalha/research-agent-skills | Python | 0 | MIT |  | [repo](https://github.com/kmtalha/research-agent-skills) |
 | AI-Observor/obs-talk-studio | TypeScript | 0 | MIT |  | [repo](https://github.com/AI-Observor/obs-talk-studio) |
+| certifeidbxg-max/videoslater | Python | 0 | MIT |  | [repo](https://github.com/certifeidbxg-max/videoslater) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1516,6 +1517,11 @@ updatedAt: 2026-12-16
 - Sotelo1789/spoiler-shield — licença: unknown
 - mhambaryann/apex_bot — licença: unknown
 - g1h1o1s1t/cyber-study-podcast-feed — licença: unknown
+- nishithapandey/Question-Paper-Assistant — licença: unknown
+- kacperwojnar/archlens-lector — licença: unknown
+- crzyc0d3r/sparse-dense-memory-graph — licença: unknown
+- KirillMikhailov442/classification-of-news-by-topic — licença: unknown
+- omarhamed998833/msmarco-ann-indexes — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

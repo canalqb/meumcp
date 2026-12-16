@@ -302,6 +302,8 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-16T20:42:17.428Z | certifeidbxg-max/videoslater | 0 | MIT | 200 |
+
 | 2026-12-16T05:29:59.825Z | kmtalha/research-agent-skills | 0 | MIT | 200 |
 
 | 2026-12-16T05:30:01.015Z | AI-Observor/obs-talk-studio | 0 | MIT | 200 |
