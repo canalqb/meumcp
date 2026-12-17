@@ -302,6 +302,12 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-17T17:33:17.087Z | TommyJC/ConditionalTopicUpdater | 0 | MPL-2.0 | 200 |
+
+| 2026-12-17T17:33:19.149Z | CodeAndroid1590/claude-faceless-shorts | 0 | MIT | 200 |
+
+| 2026-12-17T17:33:21.351Z | guma-robots/unitree-sdk2-topic-hz-watchdog | 0 | MIT | 200 |
+
 | 2026-12-17T04:22:41.228Z | frog8174/lantern | 0 | MIT | 200 |
 
 | 2026-12-17T04:22:42.250Z | apexhive-hq/chatatlas | 0 | MIT | 200 |

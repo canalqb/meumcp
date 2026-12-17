@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1507 total, 457 validados free, 1050 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1514 total, 460 validados free, 1054 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1507
+version: 1514
 createdAt: 2026-12-17
 updatedAt: 2026-12-17
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-17T04:22:44.412Z
-> Total descoberto: 1507 | Validados (HTTP 200 + free): 457 | Pulados (licença paga/enterprise): 1050
+> Última execução: 2026-12-17T17:33:21.354Z
+> Total descoberto: 1514 | Validados (HTTP 200 + free): 460 | Pulados (licença paga/enterprise): 1054
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -478,6 +478,9 @@ updatedAt: 2026-12-17
 | certifeidbxg-max/videoslater | Python | 0 | MIT |  | [repo](https://github.com/certifeidbxg-max/videoslater) |
 | frog8174/lantern | Python | 0 | MIT | academic, byok, fastapi | [repo](https://github.com/frog8174/lantern) |
 | apexhive-hq/chatatlas | TypeScript | 0 | MIT | ai-agents, chat-history, cli | [repo](https://github.com/apexhive-hq/chatatlas) |
+| TommyJC/ConditionalTopicUpdater | Python | 0 | MPL-2.0 |  | [repo](https://github.com/TommyJC/ConditionalTopicUpdater) |
+| CodeAndroid1590/claude-faceless-shorts | Python | 0 | MIT | claude-code, claude-skill, edge-tts | [repo](https://github.com/CodeAndroid1590/claude-faceless-shorts) |
+| guma-robots/unitree-sdk2-topic-hz-watchdog | Python | 0 | MIT | dds, embodied-ai, humanoid-robotics | [repo](https://github.com/guma-robots/unitree-sdk2-topic-hz-watchdog) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1531,6 +1534,10 @@ updatedAt: 2026-12-17
 - CyRofan/crypto-scholar — licença: unknown
 - mrleminhtam/zalo-tele-whatsapp-lmt — licença: unknown
 - sunlearnit/mochi_words — licença: unknown
+- sajjad-zeinali/chemical-engineering-landscape — licença: NOASSERTION
+- NCETtoIIT/Aktu-Sutra — licença: unknown
+- KoushikSivakumar/Research-Abstract-Topic-Classifier — licença: unknown
+- gordanasendic/medical-content-lab — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
