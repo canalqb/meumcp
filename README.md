@@ -302,6 +302,14 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-18T03:41:29.211Z | alizeidan06/Grok-Topic-Finder | 0 | MIT | 200 |
+
+| 2026-12-18T03:41:31.704Z | vbc-official/res-feynman-concept-explainer | 0 | MIT | 200 |
+
+| 2026-12-18T03:41:32.854Z | vbc-official/seo-topical-authority-hub-spoke | 0 | MIT | 200 |
+
+| 2026-12-18T03:41:34.056Z | vbc-official/mkt-seo-keyword-topic-cluster | 0 | MIT | 200 |
+
 | 2026-12-17T17:33:17.087Z | TommyJC/ConditionalTopicUpdater | 0 | MPL-2.0 | 200 |
 
 | 2026-12-17T17:33:19.149Z | CodeAndroid1590/claude-faceless-shorts | 0 | MIT | 200 |

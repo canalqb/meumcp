@@ -21816,5 +21816,92 @@
       "watchdog"
     ],
     "readme_absorbed": "guma-robots/unitree-sdk2-topic-hz-watchdog"
+  },
+  {
+    "id": 1501495834,
+    "full_name": "alizeidan06/Grok-Topic-Finder",
+    "url": "https://github.com/alizeidan06/Grok-Topic-Finder",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-18T03:41:29.211Z",
+    "topics": [],
+    "readme_absorbed": "alizeidan06/Grok-Topic-Finder"
+  },
+  {
+    "id": 1501485523,
+    "full_name": "mythilikokila/AI-Based-Personalized-Learning-Path-Recommender-Using-Knowledge-Graphs",
+    "url": "https://github.com/mythilikokila/AI-Based-Personalized-Learning-Path-Recommender-Using-Knowledge-Graphs",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-18T03:41:30.430Z",
+    "topics": [],
+    "readme_absorbed": "mythilikokila/AI-Based-Personalized-Learning-Path-Recommender-Using-Knowledge-Graphs"
+  },
+  {
+    "id": 1501315696,
+    "full_name": "vbc-official/res-feynman-concept-explainer",
+    "url": "https://github.com/vbc-official/res-feynman-concept-explainer",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-18T03:41:31.704Z",
+    "topics": [
+      "agent-skills",
+      "ai-skill",
+      "antigravity-skill",
+      "claude-skill",
+      "universal-skills",
+      "vbc-research-learning"
+    ],
+    "readme_absorbed": "vbc-official/res-feynman-concept-explainer"
+  },
+  {
+    "id": 1501272233,
+    "full_name": "vbc-official/seo-topical-authority-hub-spoke",
+    "url": "https://github.com/vbc-official/seo-topical-authority-hub-spoke",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-18T03:41:32.854Z",
+    "topics": [
+      "agent-skills",
+      "ai-skill",
+      "antigravity-skill",
+      "claude-skill",
+      "universal-skills",
+      "vbc-seo-content"
+    ],
+    "readme_absorbed": "vbc-official/seo-topical-authority-hub-spoke"
+  },
+  {
+    "id": 1501043520,
+    "full_name": "vbc-official/mkt-seo-keyword-topic-cluster",
+    "url": "https://github.com/vbc-official/mkt-seo-keyword-topic-cluster",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-18T03:41:34.056Z",
+    "topics": [
+      "agent-skills",
+      "ai-skill",
+      "antigravity-skill",
+      "claude-skill",
+      "vbc-content-seo",
+      "vbc-vietnam",
+      "vietnam"
+    ],
+    "readme_absorbed": "vbc-official/mkt-seo-keyword-topic-cluster"
   }
 ]

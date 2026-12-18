@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1514 total, 460 validados free, 1054 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1519 total, 464 validados free, 1055 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1514
-createdAt: 2026-12-17
-updatedAt: 2026-12-17
+version: 1519
+createdAt: 2026-12-18
+updatedAt: 2026-12-18
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-17T17:33:21.354Z
-> Total descoberto: 1514 | Validados (HTTP 200 + free): 460 | Pulados (licença paga/enterprise): 1054
+> Última execução: 2026-12-18T03:41:34.059Z
+> Total descoberto: 1519 | Validados (HTTP 200 + free): 464 | Pulados (licença paga/enterprise): 1055
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -481,6 +481,10 @@ updatedAt: 2026-12-17
 | TommyJC/ConditionalTopicUpdater | Python | 0 | MPL-2.0 |  | [repo](https://github.com/TommyJC/ConditionalTopicUpdater) |
 | CodeAndroid1590/claude-faceless-shorts | Python | 0 | MIT | claude-code, claude-skill, edge-tts | [repo](https://github.com/CodeAndroid1590/claude-faceless-shorts) |
 | guma-robots/unitree-sdk2-topic-hz-watchdog | Python | 0 | MIT | dds, embodied-ai, humanoid-robotics | [repo](https://github.com/guma-robots/unitree-sdk2-topic-hz-watchdog) |
+| alizeidan06/Grok-Topic-Finder | Python | 0 | MIT |  | [repo](https://github.com/alizeidan06/Grok-Topic-Finder) |
+| vbc-official/res-feynman-concept-explainer | Python | 0 | MIT | agent-skills, ai-skill, antigravity-skill | [repo](https://github.com/vbc-official/res-feynman-concept-explainer) |
+| vbc-official/seo-topical-authority-hub-spoke | Python | 0 | MIT | agent-skills, ai-skill, antigravity-skill | [repo](https://github.com/vbc-official/seo-topical-authority-hub-spoke) |
+| vbc-official/mkt-seo-keyword-topic-cluster | Python | 0 | MIT | agent-skills, ai-skill, antigravity-skill | [repo](https://github.com/vbc-official/mkt-seo-keyword-topic-cluster) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1538,6 +1542,7 @@ updatedAt: 2026-12-17
 - NCETtoIIT/Aktu-Sutra — licença: unknown
 - KoushikSivakumar/Research-Abstract-Topic-Classifier — licença: unknown
 - gordanasendic/medical-content-lab — licença: unknown
+- mythilikokila/AI-Based-Personalized-Learning-Path-Recommender-Using-Knowledge-Graphs — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
