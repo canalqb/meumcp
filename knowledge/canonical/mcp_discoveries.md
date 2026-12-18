@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1519 total, 464 validados free, 1055 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1523 total, 465 validados free, 1058 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1519
+version: 1523
 createdAt: 2026-12-18
 updatedAt: 2026-12-18
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-18T03:41:34.059Z
-> Total descoberto: 1519 | Validados (HTTP 200 + free): 464 | Pulados (licença paga/enterprise): 1055
+> Última execução: 2026-12-18T17:16:51.054Z
+> Total descoberto: 1523 | Validados (HTTP 200 + free): 465 | Pulados (licença paga/enterprise): 1058
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -485,6 +485,7 @@ updatedAt: 2026-12-18
 | vbc-official/res-feynman-concept-explainer | Python | 0 | MIT | agent-skills, ai-skill, antigravity-skill | [repo](https://github.com/vbc-official/res-feynman-concept-explainer) |
 | vbc-official/seo-topical-authority-hub-spoke | Python | 0 | MIT | agent-skills, ai-skill, antigravity-skill | [repo](https://github.com/vbc-official/seo-topical-authority-hub-spoke) |
 | vbc-official/mkt-seo-keyword-topic-cluster | Python | 0 | MIT | agent-skills, ai-skill, antigravity-skill | [repo](https://github.com/vbc-official/mkt-seo-keyword-topic-cluster) |
+| qian0423/ai-discussion-forum | Python | 0 | MIT | ai-agents, claude-code, codex | [repo](https://github.com/qian0423/ai-discussion-forum) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1543,6 +1544,9 @@ updatedAt: 2026-12-18
 - KoushikSivakumar/Research-Abstract-Topic-Classifier — licença: unknown
 - gordanasendic/medical-content-lab — licença: unknown
 - mythilikokila/AI-Based-Personalized-Learning-Path-Recommender-Using-Knowledge-Graphs — licença: unknown
+- Cloris-la/customer-insights-dashboard — licença: unknown
+- Tc807/GFG_DSA — licença: unknown
+- Sudeeptachoudhury/academic-intelligence-platform — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

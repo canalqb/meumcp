@@ -21903,5 +21903,73 @@
       "vietnam"
     ],
     "readme_absorbed": "vbc-official/mkt-seo-keyword-topic-cluster"
+  },
+  {
+    "id": 1502316500,
+    "full_name": "Cloris-la/customer-insights-dashboard",
+    "url": "https://github.com/Cloris-la/customer-insights-dashboard",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-18T17:16:48.092Z",
+    "topics": [],
+    "readme_absorbed": "Cloris-la/customer-insights-dashboard"
+  },
+  {
+    "id": 1501727994,
+    "full_name": "Tc807/GFG_DSA",
+    "url": "https://github.com/Tc807/GFG_DSA",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-18T17:16:49.116Z",
+    "topics": [],
+    "readme_absorbed": "Tc807/GFG_DSA"
+  },
+  {
+    "id": 1502263709,
+    "full_name": "qian0423/ai-discussion-forum",
+    "url": "https://github.com/qian0423/ai-discussion-forum",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-18T17:16:50.059Z",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "collaboration",
+      "multi-agent",
+      "python",
+      "self-hosted",
+      "sse"
+    ],
+    "readme_absorbed": "qian0423/ai-discussion-forum"
+  },
+  {
+    "id": 1502232334,
+    "full_name": "Sudeeptachoudhury/academic-intelligence-platform",
+    "url": "https://github.com/Sudeeptachoudhury/academic-intelligence-platform",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-18T17:16:51.052Z",
+    "topics": [
+      "fastapi",
+      "machine-learning",
+      "pandas",
+      "python",
+      "scikit-learn",
+      "sqlalchemy"
+    ],
+    "readme_absorbed": "Sudeeptachoudhury/academic-intelligence-platform"
   }
 ]
