@@ -302,6 +302,8 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-19T03:37:55.742Z | ryanjsisson/yt-research-pipeline | 0 | MIT | 200 |
+
 | 2026-12-18T17:16:50.059Z | qian0423/ai-discussion-forum | 0 | MIT | 200 |
 
 | 2026-12-18T03:41:29.211Z | alizeidan06/Grok-Topic-Finder | 0 | MIT | 200 |

@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1523 total, 465 validados free, 1058 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1527 total, 466 validados free, 1061 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1523
-createdAt: 2026-12-18
-updatedAt: 2026-12-18
+version: 1527
+createdAt: 2026-12-19
+updatedAt: 2026-12-19
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-18T17:16:51.054Z
-> Total descoberto: 1523 | Validados (HTTP 200 + free): 465 | Pulados (licença paga/enterprise): 1058
+> Última execução: 2026-12-19T03:37:59.208Z
+> Total descoberto: 1527 | Validados (HTTP 200 + free): 466 | Pulados (licença paga/enterprise): 1061
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -486,6 +486,7 @@ updatedAt: 2026-12-18
 | vbc-official/seo-topical-authority-hub-spoke | Python | 0 | MIT | agent-skills, ai-skill, antigravity-skill | [repo](https://github.com/vbc-official/seo-topical-authority-hub-spoke) |
 | vbc-official/mkt-seo-keyword-topic-cluster | Python | 0 | MIT | agent-skills, ai-skill, antigravity-skill | [repo](https://github.com/vbc-official/mkt-seo-keyword-topic-cluster) |
 | qian0423/ai-discussion-forum | Python | 0 | MIT | ai-agents, claude-code, codex | [repo](https://github.com/qian0423/ai-discussion-forum) |
+| ryanjsisson/yt-research-pipeline | Python | 0 | MIT |  | [repo](https://github.com/ryanjsisson/yt-research-pipeline) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1547,6 +1548,9 @@ updatedAt: 2026-12-18
 - Cloris-la/customer-insights-dashboard — licença: unknown
 - Tc807/GFG_DSA — licença: unknown
 - Sudeeptachoudhury/academic-intelligence-platform — licença: unknown
+- panchalritesh111/agentic-research-assistant — licença: unknown
+- Conqueror321/kazakh-russian-review-topics — licença: unknown
+- rindote124/leetcode — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

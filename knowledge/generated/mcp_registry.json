@@ -21971,5 +21971,65 @@
       "sqlalchemy"
     ],
     "readme_absorbed": "Sudeeptachoudhury/academic-intelligence-platform"
+  },
+  {
+    "id": 1502646886,
+    "full_name": "ryanjsisson/yt-research-pipeline",
+    "url": "https://github.com/ryanjsisson/yt-research-pipeline",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-19T03:37:55.742Z",
+    "topics": [],
+    "readme_absorbed": "ryanjsisson/yt-research-pipeline"
+  },
+  {
+    "id": 1502771433,
+    "full_name": "panchalritesh111/agentic-research-assistant",
+    "url": "https://github.com/panchalritesh111/agentic-research-assistant",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-19T03:37:56.835Z",
+    "topics": [],
+    "readme_absorbed": "panchalritesh111/agentic-research-assistant"
+  },
+  {
+    "id": 1502383923,
+    "full_name": "Conqueror321/kazakh-russian-review-topics",
+    "url": "https://github.com/Conqueror321/kazakh-russian-review-topics",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-19T03:37:57.944Z",
+    "topics": [],
+    "readme_absorbed": "Conqueror321/kazakh-russian-review-topics"
+  },
+  {
+    "id": 1502747065,
+    "full_name": "rindote124/leetcode",
+    "url": "https://github.com/rindote124/leetcode",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-19T03:37:59.205Z",
+    "topics": [
+      "algorithms",
+      "c",
+      "competitive-programming",
+      "cpp",
+      "data-structures",
+      "leetcode",
+      "python"
+    ],
+    "readme_absorbed": "rindote124/leetcode"
   }
 ]
