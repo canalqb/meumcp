@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1527 total, 466 validados free, 1061 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1538 total, 469 validados free, 1069 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1527
+version: 1538
 createdAt: 2026-12-19
 updatedAt: 2026-12-19
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-19T03:37:59.208Z
-> Total descoberto: 1527 | Validados (HTTP 200 + free): 466 | Pulados (licença paga/enterprise): 1061
+> Última execução: 2026-12-19T16:26:09.139Z
+> Total descoberto: 1538 | Validados (HTTP 200 + free): 469 | Pulados (licença paga/enterprise): 1069
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -487,6 +487,9 @@ updatedAt: 2026-12-19
 | vbc-official/mkt-seo-keyword-topic-cluster | Python | 0 | MIT | agent-skills, ai-skill, antigravity-skill | [repo](https://github.com/vbc-official/mkt-seo-keyword-topic-cluster) |
 | qian0423/ai-discussion-forum | Python | 0 | MIT | ai-agents, claude-code, codex | [repo](https://github.com/qian0423/ai-discussion-forum) |
 | ryanjsisson/yt-research-pipeline | Python | 0 | MIT |  | [repo](https://github.com/ryanjsisson/yt-research-pipeline) |
+| harry-water/topicboard-mcp | Python | 0 | MIT | ai-agents, claude-code, codex | [repo](https://github.com/harry-water/topicboard-mcp) |
+| RR2000/quiz-backend | Python | 0 | MIT |  | [repo](https://github.com/RR2000/quiz-backend) |
+| wuduozhi/orca-feishu-bridge | TypeScript | 0 | MIT | orca-plugin | [repo](https://github.com/wuduozhi/orca-feishu-bridge) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1551,6 +1554,14 @@ updatedAt: 2026-12-19
 - panchalritesh111/agentic-research-assistant — licença: unknown
 - Conqueror321/kazakh-russian-review-topics — licença: unknown
 - rindote124/leetcode — licença: unknown
+- syedhafeez-dev/Research-Abstract-Topic-Classifier — licença: unknown
+- mayur8306/Capstone-Project- — licença: unknown
+- begawansemar7-pixel/semar-studio — licença: unknown
+- saurabhyadavmsd/stackoverflow-duplicate-detection — licença: unknown
+- MrTimonM/wafer-path-optimizer — licença: unknown
+- kujtim-iu/complaint-topics — licença: unknown
+- AttadeepSawale/EduVerse-AI — licença: unknown
+- Nikhil3297/genai-study-helper — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

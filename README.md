@@ -302,6 +302,12 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-19T16:26:02.093Z | harry-water/topicboard-mcp | 0 | MIT | 200 |
+
+| 2026-12-19T16:26:08.134Z | RR2000/quiz-backend | 0 | MIT | 200 |
+
+| 2026-12-19T16:26:09.134Z | wuduozhi/orca-feishu-bridge | 0 | MIT | 200 |
+
 | 2026-12-19T03:37:55.742Z | ryanjsisson/yt-research-pipeline | 0 | MIT | 200 |
 
 | 2026-12-18T17:16:50.059Z | qian0423/ai-discussion-forum | 0 | MIT | 200 |
