@@ -302,6 +302,18 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-20T16:42:21.012Z | trendpulseus/trendpulse-content-calendar | 0 | MIT | 200 |
+
+| 2026-12-20T16:42:22.986Z | mmd-kad/PaperBoy | 1 | MIT | 200 |
+
+| 2026-12-20T16:42:23.993Z | yell0wfl4sh/pulse24-ai-news-tv | 0 | MIT | 200 |
+
+| 2026-12-20T16:42:24.988Z | janluca22467/readme-glowup | 0 | MIT | 200 |
+
+| 2026-12-20T16:42:26.061Z | Himanshu-2005-code/examlens | 0 | MIT | 200 |
+
+| 2026-12-20T16:42:29.117Z | Ahsrah-09/Perceptron-loan-approval | 0 | MIT | 200 |
+
 | 2026-12-20T03:20:38.181Z | zhengas2o3/lda-lab | 0 | MIT | 200 |
 
 | 2026-12-20T03:20:39.087Z | mayakaimitchell/good-soup | 0 | MIT | 200 |

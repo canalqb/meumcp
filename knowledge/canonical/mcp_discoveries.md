@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1543 total, 472 validados free, 1071 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1553 total, 478 validados free, 1075 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1543
+version: 1553
 createdAt: 2026-12-20
 updatedAt: 2026-12-20
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-20T03:20:41.754Z
-> Total descoberto: 1543 | Validados (HTTP 200 + free): 472 | Pulados (licença paga/enterprise): 1071
+> Última execução: 2026-12-20T16:42:29.120Z
+> Total descoberto: 1553 | Validados (HTTP 200 + free): 478 | Pulados (licença paga/enterprise): 1075
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -493,6 +493,12 @@ updatedAt: 2026-12-20
 | zhengas2o3/lda-lab | Python | 0 | MIT |  | [repo](https://github.com/zhengas2o3/lda-lab) |
 | mayakaimitchell/good-soup | TypeScript | 0 | MIT |  | [repo](https://github.com/mayakaimitchell/good-soup) |
 | harry-water/topicboard-hub-mcp | Python | 0 | MIT | ai-agents, claude-code, codex | [repo](https://github.com/harry-water/topicboard-hub-mcp) |
+| trendpulseus/trendpulse-content-calendar | Python | 0 | MIT |  | [repo](https://github.com/trendpulseus/trendpulse-content-calendar) |
+| mmd-kad/PaperBoy | TypeScript | 1 | MIT |  | [repo](https://github.com/mmd-kad/PaperBoy) |
+| yell0wfl4sh/pulse24-ai-news-tv | TypeScript | 0 | MIT |  | [repo](https://github.com/yell0wfl4sh/pulse24-ai-news-tv) |
+| janluca22467/readme-glowup | Python | 0 | MIT | agent-skills, ai-agents, badges | [repo](https://github.com/janluca22467/readme-glowup) |
+| Himanshu-2005-code/examlens | TypeScript | 0 | MIT |  | [repo](https://github.com/Himanshu-2005-code/examlens) |
+| Ahsrah-09/Perceptron-loan-approval | Python | 0 | MIT |  | [repo](https://github.com/Ahsrah-09/Perceptron-loan-approval) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1567,6 +1573,10 @@ updatedAt: 2026-12-20
 - Nikhil3297/genai-study-helper — licença: unknown
 - CH-V-SAditya/vectorscout — licença: unknown
 - WangYiBen0/dsh-plugin-index — licença: unknown
+- jayden-crypto/hr-it-helpdesk-agent — licença: unknown
+- NRK-27/Studymate — licença: unknown
+- amanallahbakshi-ctrl/topic-a7-compressible-flow — licença: unknown
+- miguel-arias-sv/bert-sentiment — licença: NOASSERTION
 
 ## MCPs inválidos (HTTP != 200)
 
