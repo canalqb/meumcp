@@ -302,6 +302,12 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-20T03:20:38.181Z | zhengas2o3/lda-lab | 0 | MIT | 200 |
+
+| 2026-12-20T03:20:39.087Z | mayakaimitchell/good-soup | 0 | MIT | 200 |
+
+| 2026-12-20T03:20:41.751Z | harry-water/topicboard-hub-mcp | 0 | MIT | 200 |
+
 | 2026-12-19T16:26:02.093Z | harry-water/topicboard-mcp | 0 | MIT | 200 |
 
 | 2026-12-19T16:26:08.134Z | RR2000/quiz-backend | 0 | MIT | 200 |

@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1538 total, 469 validados free, 1069 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1543 total, 472 validados free, 1071 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1538
-createdAt: 2026-12-19
-updatedAt: 2026-12-19
+version: 1543
+createdAt: 2026-12-20
+updatedAt: 2026-12-20
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-19T16:26:09.139Z
-> Total descoberto: 1538 | Validados (HTTP 200 + free): 469 | Pulados (licença paga/enterprise): 1069
+> Última execução: 2026-12-20T03:20:41.754Z
+> Total descoberto: 1543 | Validados (HTTP 200 + free): 472 | Pulados (licença paga/enterprise): 1071
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -490,6 +490,9 @@ updatedAt: 2026-12-19
 | harry-water/topicboard-mcp | Python | 0 | MIT | ai-agents, claude-code, codex | [repo](https://github.com/harry-water/topicboard-mcp) |
 | RR2000/quiz-backend | Python | 0 | MIT |  | [repo](https://github.com/RR2000/quiz-backend) |
 | wuduozhi/orca-feishu-bridge | TypeScript | 0 | MIT | orca-plugin | [repo](https://github.com/wuduozhi/orca-feishu-bridge) |
+| zhengas2o3/lda-lab | Python | 0 | MIT |  | [repo](https://github.com/zhengas2o3/lda-lab) |
+| mayakaimitchell/good-soup | TypeScript | 0 | MIT |  | [repo](https://github.com/mayakaimitchell/good-soup) |
+| harry-water/topicboard-hub-mcp | Python | 0 | MIT | ai-agents, claude-code, codex | [repo](https://github.com/harry-water/topicboard-hub-mcp) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1562,6 +1565,8 @@ updatedAt: 2026-12-19
 - kujtim-iu/complaint-topics — licença: unknown
 - AttadeepSawale/EduVerse-AI — licença: unknown
 - Nikhil3297/genai-study-helper — licença: unknown
+- CH-V-SAditya/vectorscout — licença: unknown
+- WangYiBen0/dsh-plugin-index — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

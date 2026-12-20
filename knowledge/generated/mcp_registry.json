@@ -22185,5 +22185,81 @@
       "orca-plugin"
     ],
     "readme_absorbed": "wuduozhi/orca-feishu-bridge"
+  },
+  {
+    "id": 1503925982,
+    "full_name": "zhengas2o3/lda-lab",
+    "url": "https://github.com/zhengas2o3/lda-lab",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-20T03:20:38.181Z",
+    "topics": [],
+    "readme_absorbed": "zhengas2o3/lda-lab"
+  },
+  {
+    "id": 1503775864,
+    "full_name": "mayakaimitchell/good-soup",
+    "url": "https://github.com/mayakaimitchell/good-soup",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-20T03:20:39.087Z",
+    "topics": [],
+    "readme_absorbed": "mayakaimitchell/good-soup"
+  },
+  {
+    "id": 1503866170,
+    "full_name": "CH-V-SAditya/vectorscout",
+    "url": "https://github.com/CH-V-SAditya/vectorscout",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-20T03:20:39.948Z",
+    "topics": [],
+    "readme_absorbed": "CH-V-SAditya/vectorscout"
+  },
+  {
+    "id": 1503878921,
+    "full_name": "WangYiBen0/dsh-plugin-index",
+    "url": "https://github.com/WangYiBen0/dsh-plugin-index",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-20T03:20:40.798Z",
+    "topics": [],
+    "readme_absorbed": "WangYiBen0/dsh-plugin-index"
+  },
+  {
+    "id": 1503848393,
+    "full_name": "harry-water/topicboard-hub-mcp",
+    "url": "https://github.com/harry-water/topicboard-hub-mcp",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-20T03:20:41.751Z",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "mcp",
+      "model-context-protocol",
+      "multi-agent",
+      "sqlite",
+      "ssh",
+      "systemd"
+    ],
+    "readme_absorbed": "harry-water/topicboard-hub-mcp"
   }
 ]
