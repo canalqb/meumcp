@@ -302,6 +302,12 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-21T20:43:02.763Z | domainus/ardia-plugins | 0 | MIT | 200 |
+
+| 2026-12-21T20:43:03.703Z | qua1ken/ha-dashboard-sync | 0 | MIT | 200 |
+
+| 2026-12-21T20:43:05.482Z | yaminii-sahu/StudyQuest | 0 | MIT | 200 |
+
 | 2026-12-20T16:42:21.012Z | trendpulseus/trendpulse-content-calendar | 0 | MIT | 200 |
 
 | 2026-12-20T16:42:22.986Z | mmd-kad/PaperBoy | 1 | MIT | 200 |

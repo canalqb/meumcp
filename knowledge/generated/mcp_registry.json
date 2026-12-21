@@ -22501,5 +22501,112 @@
     "validated_at": "2026-12-21T03:42:01.131Z",
     "topics": [],
     "readme_absorbed": "yanjiadayuan/feed-ingerdient-tool"
+  },
+  {
+    "id": 1506117294,
+    "full_name": "domainus/ardia-plugins",
+    "url": "https://github.com/domainus/ardia-plugins",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-21T20:43:02.763Z",
+    "topics": [
+      "ardia",
+      "ardia-browser",
+      "browser-plugins",
+      "cyclomatic-complexity",
+      "local-llm",
+      "shift-left",
+      "typescript"
+    ],
+    "readme_absorbed": "domainus/ardia-plugins"
+  },
+  {
+    "id": 1506134367,
+    "full_name": "qua1ken/ha-dashboard-sync",
+    "url": "https://github.com/qua1ken/ha-dashboard-sync",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-21T20:43:03.703Z",
+    "topics": [],
+    "readme_absorbed": "qua1ken/ha-dashboard-sync"
+  },
+  {
+    "id": 1506138582,
+    "full_name": "ANUKSHA2004/youtube-summarizer-qa-rag",
+    "url": "https://github.com/ANUKSHA2004/youtube-summarizer-qa-rag",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-21T20:43:04.643Z",
+    "topics": [],
+    "readme_absorbed": "ANUKSHA2004/youtube-summarizer-qa-rag"
+  },
+  {
+    "id": 1506087553,
+    "full_name": "yaminii-sahu/StudyQuest",
+    "url": "https://github.com/yaminii-sahu/StudyQuest",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-21T20:43:05.482Z",
+    "topics": [],
+    "readme_absorbed": "yaminii-sahu/StudyQuest"
+  },
+  {
+    "id": 1505975508,
+    "full_name": "AndrejAngelovski/curate",
+    "url": "https://github.com/AndrejAngelovski/curate",
+    "language": "Python",
+    "stars": 0,
+    "license": "AGPL-3.0",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-21T20:43:06.411Z",
+    "topics": [
+      "agpl",
+      "fastapi",
+      "instagram",
+      "local-first",
+      "open-core",
+      "privacy",
+      "react"
+    ],
+    "readme_absorbed": "AndrejAngelovski/curate"
+  },
+  {
+    "id": 1506099772,
+    "full_name": "Akash36343/topic-scraper-to-sheet",
+    "url": "https://github.com/Akash36343/topic-scraper-to-sheet",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-21T20:43:07.425Z",
+    "topics": [],
+    "readme_absorbed": null
+  },
+  {
+    "id": 1506081019,
+    "full_name": "Zoe-Paz/people-analytics-pipeline",
+    "url": "https://github.com/Zoe-Paz/people-analytics-pipeline",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-21T20:43:08.403Z",
+    "topics": [],
+    "readme_absorbed": "Zoe-Paz/people-analytics-pipeline"
   }
 ]

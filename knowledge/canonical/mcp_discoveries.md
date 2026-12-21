@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1559 total, 478 validados free, 1081 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1566 total, 481 validados free, 1085 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1559
+version: 1566
 createdAt: 2026-12-21
 updatedAt: 2026-12-21
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-21T03:42:01.133Z
-> Total descoberto: 1559 | Validados (HTTP 200 + free): 478 | Pulados (licença paga/enterprise): 1081
+> Última execução: 2026-12-21T20:43:08.406Z
+> Total descoberto: 1566 | Validados (HTTP 200 + free): 481 | Pulados (licença paga/enterprise): 1085
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -499,6 +499,9 @@ updatedAt: 2026-12-21
 | janluca22467/readme-glowup | Python | 0 | MIT | agent-skills, ai-agents, badges | [repo](https://github.com/janluca22467/readme-glowup) |
 | Himanshu-2005-code/examlens | TypeScript | 0 | MIT |  | [repo](https://github.com/Himanshu-2005-code/examlens) |
 | Ahsrah-09/Perceptron-loan-approval | Python | 0 | MIT |  | [repo](https://github.com/Ahsrah-09/Perceptron-loan-approval) |
+| domainus/ardia-plugins | TypeScript | 0 | MIT | ardia, ardia-browser, browser-plugins | [repo](https://github.com/domainus/ardia-plugins) |
+| qua1ken/ha-dashboard-sync | Python | 0 | MIT |  | [repo](https://github.com/qua1ken/ha-dashboard-sync) |
+| yaminii-sahu/StudyQuest | TypeScript | 0 | MIT |  | [repo](https://github.com/yaminii-sahu/StudyQuest) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1583,6 +1586,10 @@ updatedAt: 2026-12-21
 - hiroki-tamba-research/trendboard — licença: unknown
 - bharathmcin/ollama-study-agent — licença: unknown
 - yanjiadayuan/feed-ingerdient-tool — licença: unknown
+- ANUKSHA2004/youtube-summarizer-qa-rag — licença: unknown
+- AndrejAngelovski/curate — licença: AGPL-3.0
+- Akash36343/topic-scraper-to-sheet — licença: unknown
+- Zoe-Paz/people-analytics-pipeline — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
