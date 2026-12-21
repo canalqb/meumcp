@@ -22421,5 +22421,85 @@
     "validated_at": "2026-12-20T16:42:29.117Z",
     "topics": [],
     "readme_absorbed": "Ahsrah-09/Perceptron-loan-approval"
+  },
+  {
+    "id": 1505088643,
+    "full_name": "Brayan0210/prueba2topico",
+    "url": "https://github.com/Brayan0210/prueba2topico",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-21T03:41:55.735Z",
+    "topics": [],
+    "readme_absorbed": "Brayan0210/prueba2topico"
+  },
+  {
+    "id": 1505086994,
+    "full_name": "janiyabautista613/honest-readme-dec21",
+    "url": "https://github.com/janiyabautista613/honest-readme-dec21",
+    "language": "Python",
+    "stars": 0,
+    "license": "NOASSERTION",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-21T03:41:56.909Z",
+    "topics": [
+      "makefun"
+    ],
+    "readme_absorbed": "janiyabautista613/honest-readme-dec21"
+  },
+  {
+    "id": 1505084157,
+    "full_name": "timkeeeeeen/b2b-creator-shortlist",
+    "url": "https://github.com/timkeeeeeen/b2b-creator-shortlist",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-21T03:41:57.835Z",
+    "topics": [],
+    "readme_absorbed": "timkeeeeeen/b2b-creator-shortlist"
+  },
+  {
+    "id": 1505051676,
+    "full_name": "hiroki-tamba-research/trendboard",
+    "url": "https://github.com/hiroki-tamba-research/trendboard",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-21T03:41:58.977Z",
+    "topics": [],
+    "readme_absorbed": "hiroki-tamba-research/trendboard"
+  },
+  {
+    "id": 1505049990,
+    "full_name": "bharathmcin/ollama-study-agent",
+    "url": "https://github.com/bharathmcin/ollama-study-agent",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-21T03:42:00.035Z",
+    "topics": [],
+    "readme_absorbed": "bharathmcin/ollama-study-agent"
+  },
+  {
+    "id": 1505039700,
+    "full_name": "yanjiadayuan/feed-ingerdient-tool",
+    "url": "https://github.com/yanjiadayuan/feed-ingerdient-tool",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-21T03:42:01.131Z",
+    "topics": [],
+    "readme_absorbed": "yanjiadayuan/feed-ingerdient-tool"
   }
 ]

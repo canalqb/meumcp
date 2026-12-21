@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1553 total, 478 validados free, 1075 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1559 total, 478 validados free, 1081 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1553
-createdAt: 2026-12-20
-updatedAt: 2026-12-20
+version: 1559
+createdAt: 2026-12-21
+updatedAt: 2026-12-21
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-20T16:42:29.120Z
-> Total descoberto: 1553 | Validados (HTTP 200 + free): 478 | Pulados (licença paga/enterprise): 1075
+> Última execução: 2026-12-21T03:42:01.133Z
+> Total descoberto: 1559 | Validados (HTTP 200 + free): 478 | Pulados (licença paga/enterprise): 1081
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -1577,6 +1577,12 @@ updatedAt: 2026-12-20
 - NRK-27/Studymate — licença: unknown
 - amanallahbakshi-ctrl/topic-a7-compressible-flow — licença: unknown
 - miguel-arias-sv/bert-sentiment — licença: NOASSERTION
+- Brayan0210/prueba2topico — licença: unknown
+- janiyabautista613/honest-readme-dec21 — licença: NOASSERTION
+- timkeeeeeen/b2b-creator-shortlist — licença: unknown
+- hiroki-tamba-research/trendboard — licença: unknown
+- bharathmcin/ollama-study-agent — licença: unknown
+- yanjiadayuan/feed-ingerdient-tool — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
