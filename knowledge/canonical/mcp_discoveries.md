@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1566 total, 481 validados free, 1085 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1569 total, 481 validados free, 1088 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1566
-createdAt: 2026-12-21
-updatedAt: 2026-12-21
+version: 1569
+createdAt: 2026-12-22
+updatedAt: 2026-12-22
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-21T20:43:08.406Z
-> Total descoberto: 1566 | Validados (HTTP 200 + free): 481 | Pulados (licença paga/enterprise): 1085
+> Última execução: 2026-12-22T05:15:10.464Z
+> Total descoberto: 1569 | Validados (HTTP 200 + free): 481 | Pulados (licença paga/enterprise): 1088
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -1590,6 +1590,9 @@ updatedAt: 2026-12-21
 - AndrejAngelovski/curate — licença: AGPL-3.0
 - Akash36343/topic-scraper-to-sheet — licença: unknown
 - Zoe-Paz/people-analytics-pipeline — licença: unknown
+- sriharan21/sriharan-cyber-dashboard — licença: unknown
+- Madhu-712/student-tutor-agent — licença: unknown
+- vishals44/Animal-detection — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
