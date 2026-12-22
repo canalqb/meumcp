@@ -302,6 +302,18 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-22T18:39:22.796Z | tysirai/literature | 0 | Apache-2.0 | 200 |
+
+| 2026-12-22T18:39:23.922Z | 7s4r/seo-topic-clusters | 0 | MIT | 200 |
+
+| 2026-12-22T18:39:25.183Z | linson007/depvoyage | 0 | MIT | 200 |
+
+| 2026-12-22T18:39:26.299Z | iledesma08/learn | 0 | MIT | 200 |
+
+| 2026-12-22T18:39:27.353Z | dmeteo/coursework-topics-dapp | 0 | MIT | 200 |
+
+| 2026-12-22T18:39:30.469Z | RyderAsKing/Treetise | 0 | MIT | 200 |
+
 | 2026-12-21T20:43:02.763Z | domainus/ardia-plugins | 0 | MIT | 200 |
 
 | 2026-12-21T20:43:03.703Z | qua1ken/ha-dashboard-sync | 0 | MIT | 200 |

@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1569 total, 481 validados free, 1088 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1579 total, 487 validados free, 1092 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1569
+version: 1579
 createdAt: 2026-12-22
 updatedAt: 2026-12-22
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-22T05:15:10.464Z
-> Total descoberto: 1569 | Validados (HTTP 200 + free): 481 | Pulados (licença paga/enterprise): 1088
+> Última execução: 2026-12-22T18:39:32.815Z
+> Total descoberto: 1579 | Validados (HTTP 200 + free): 487 | Pulados (licença paga/enterprise): 1092
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -502,6 +502,12 @@ updatedAt: 2026-12-22
 | domainus/ardia-plugins | TypeScript | 0 | MIT | ardia, ardia-browser, browser-plugins | [repo](https://github.com/domainus/ardia-plugins) |
 | qua1ken/ha-dashboard-sync | Python | 0 | MIT |  | [repo](https://github.com/qua1ken/ha-dashboard-sync) |
 | yaminii-sahu/StudyQuest | TypeScript | 0 | MIT |  | [repo](https://github.com/yaminii-sahu/StudyQuest) |
+| tysirai/literature | Python | 0 | Apache-2.0 |  | [repo](https://github.com/tysirai/literature) |
+| 7s4r/seo-topic-clusters | TypeScript | 0 | MIT | ai-seo, ai-seo-tools, internal-linking | [repo](https://github.com/7s4r/seo-topic-clusters) |
+| linson007/depvoyage | Python | 0 | MIT |  | [repo](https://github.com/linson007/depvoyage) |
+| iledesma08/learn | Python | 0 | MIT |  | [repo](https://github.com/iledesma08/learn) |
+| dmeteo/coursework-topics-dapp | TypeScript | 0 | MIT |  | [repo](https://github.com/dmeteo/coursework-topics-dapp) |
+| RyderAsKing/Treetise | TypeScript | 0 | MIT | ai, books, capacitor | [repo](https://github.com/RyderAsKing/Treetise) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1593,6 +1599,10 @@ updatedAt: 2026-12-22
 - sriharan21/sriharan-cyber-dashboard — licença: unknown
 - Madhu-712/student-tutor-agent — licença: unknown
 - vishals44/Animal-detection — licença: unknown
+- tharani-sys/e387-gurney-flap-cfd — licença: unknown
+- Rohithgummuluri/Ai-Research-Agent — licença: unknown
+- SM-Forge/media — licença: unknown
+- aswinrochj/Recall — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
