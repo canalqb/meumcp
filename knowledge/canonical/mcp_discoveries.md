@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1584 total, 489 validados free, 1095 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1591 total, 490 validados free, 1101 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1584
+version: 1591
 createdAt: 2026-12-23
 updatedAt: 2026-12-23
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-23T04:31:39.851Z
-> Total descoberto: 1584 | Validados (HTTP 200 + free): 489 | Pulados (licença paga/enterprise): 1095
+> Última execução: 2026-12-23T18:34:50.609Z
+> Total descoberto: 1591 | Validados (HTTP 200 + free): 490 | Pulados (licença paga/enterprise): 1101
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -510,6 +510,7 @@ updatedAt: 2026-12-23
 | RyderAsKing/Treetise | TypeScript | 0 | MIT | ai, books, capacitor | [repo](https://github.com/RyderAsKing/Treetise) |
 | 1088766-sketch/wuhiufan-topic-distill | Python | 0 | MIT |  | [repo](https://github.com/1088766-sketch/wuhiufan-topic-distill) |
 | BenFrohman/x-draft-queue | Python | 0 | MIT |  | [repo](https://github.com/BenFrohman/x-draft-queue) |
+| vanshsharma69/archive-doc-films | Python | 0 | MIT | claude, claude-code, claude-skill | [repo](https://github.com/vanshsharma69/archive-doc-films) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1608,6 +1609,12 @@ updatedAt: 2026-12-23
 - AgMonk/nga_topic_markdown — licença: unknown
 - hohkokyoung/video-creator — licença: unknown
 - tr6542/studyhelper1 — licença: unknown
+- adicodeswell/spaced-dsa-daemon — licença: unknown
+- iamNabeelBabar/HackX_project — licença: unknown
+- Subasree-143/Netflix-Data-Science — licença: unknown
+- nickfast2025/agent-kanban — licença: unknown
+- Bab011/CINEMAFORGE-AI — licença: unknown
+- Syed-Danish-Hassan/DocumentReadingRAGApplication — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
