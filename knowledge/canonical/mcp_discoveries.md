@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1579 total, 487 validados free, 1092 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1584 total, 489 validados free, 1095 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1579
-createdAt: 2026-12-22
-updatedAt: 2026-12-22
+version: 1584
+createdAt: 2026-12-23
+updatedAt: 2026-12-23
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-22T18:39:32.815Z
-> Total descoberto: 1579 | Validados (HTTP 200 + free): 487 | Pulados (licença paga/enterprise): 1092
+> Última execução: 2026-12-23T04:31:39.851Z
+> Total descoberto: 1584 | Validados (HTTP 200 + free): 489 | Pulados (licença paga/enterprise): 1095
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -508,6 +508,8 @@ updatedAt: 2026-12-22
 | iledesma08/learn | Python | 0 | MIT |  | [repo](https://github.com/iledesma08/learn) |
 | dmeteo/coursework-topics-dapp | TypeScript | 0 | MIT |  | [repo](https://github.com/dmeteo/coursework-topics-dapp) |
 | RyderAsKing/Treetise | TypeScript | 0 | MIT | ai, books, capacitor | [repo](https://github.com/RyderAsKing/Treetise) |
+| 1088766-sketch/wuhiufan-topic-distill | Python | 0 | MIT |  | [repo](https://github.com/1088766-sketch/wuhiufan-topic-distill) |
+| BenFrohman/x-draft-queue | Python | 0 | MIT |  | [repo](https://github.com/BenFrohman/x-draft-queue) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1603,6 +1605,9 @@ updatedAt: 2026-12-22
 - Rohithgummuluri/Ai-Research-Agent — licença: unknown
 - SM-Forge/media — licença: unknown
 - aswinrochj/Recall — licença: unknown
+- AgMonk/nga_topic_markdown — licença: unknown
+- hohkokyoung/video-creator — licença: unknown
+- tr6542/studyhelper1 — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

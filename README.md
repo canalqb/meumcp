@@ -302,6 +302,10 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-23T04:31:35.979Z | 1088766-sketch/wuhiufan-topic-distill | 0 | MIT | 200 |
+
+| 2026-12-23T04:31:38.887Z | BenFrohman/x-draft-queue | 0 | MIT | 200 |
+
 | 2026-12-22T18:39:22.796Z | tysirai/literature | 0 | Apache-2.0 | 200 |
 
 | 2026-12-22T18:39:23.922Z | 7s4r/seo-topic-clusters | 0 | MIT | 200 |

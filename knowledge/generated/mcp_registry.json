@@ -22803,5 +22803,70 @@
     "validated_at": "2026-12-22T18:39:32.812Z",
     "topics": [],
     "readme_absorbed": "aswinrochj/Recall"
+  },
+  {
+    "id": 1508086432,
+    "full_name": "1088766-sketch/wuhiufan-topic-distill",
+    "url": "https://github.com/1088766-sketch/wuhiufan-topic-distill",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-23T04:31:35.979Z",
+    "topics": [],
+    "readme_absorbed": "1088766-sketch/wuhiufan-topic-distill"
+  },
+  {
+    "id": 1507934211,
+    "full_name": "AgMonk/nga_topic_markdown",
+    "url": "https://github.com/AgMonk/nga_topic_markdown",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-23T04:31:37.041Z",
+    "topics": [],
+    "readme_absorbed": "AgMonk/nga_topic_markdown"
+  },
+  {
+    "id": 1508065084,
+    "full_name": "hohkokyoung/video-creator",
+    "url": "https://github.com/hohkokyoung/video-creator",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-23T04:31:37.922Z",
+    "topics": [],
+    "readme_absorbed": "hohkokyoung/video-creator"
+  },
+  {
+    "id": 1508062208,
+    "full_name": "BenFrohman/x-draft-queue",
+    "url": "https://github.com/BenFrohman/x-draft-queue",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-23T04:31:38.887Z",
+    "topics": [],
+    "readme_absorbed": "BenFrohman/x-draft-queue"
+  },
+  {
+    "id": 1508005607,
+    "full_name": "tr6542/studyhelper1",
+    "url": "https://github.com/tr6542/studyhelper1",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-23T04:31:39.848Z",
+    "topics": [],
+    "readme_absorbed": "tr6542/studyhelper1"
   }
 ]
