@@ -302,6 +302,8 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-24T04:38:44.092Z | Nayun716/deep-research-evidence-skill | 0 | MIT | 200 |
+
 | 2026-12-23T18:34:46.508Z | vanshsharma69/archive-doc-films | 0 | MIT | 200 |
 
 | 2026-12-23T04:31:35.979Z | 1088766-sketch/wuhiufan-topic-distill | 0 | MIT | 200 |
