@@ -302,6 +302,10 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-24T18:12:58.801Z | sahilahmed21/mchrag | 0 | MIT | 200 |
+
+| 2026-12-24T18:12:59.920Z | RiccardoSturla/tubesift | 0 | MIT | 200 |
+
 | 2026-12-24T04:38:44.092Z | Nayun716/deep-research-evidence-skill | 0 | MIT | 200 |
 
 | 2026-12-23T18:34:46.508Z | vanshsharma69/archive-doc-films | 0 | MIT | 200 |

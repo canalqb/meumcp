@@ -23122,5 +23122,53 @@
     "validated_at": "2026-12-24T04:38:50.024Z",
     "topics": [],
     "readme_absorbed": "chineduKingsley/ExamVerse"
+  },
+  {
+    "id": 1509799210,
+    "full_name": "sahilahmed21/mchrag",
+    "url": "https://github.com/sahilahmed21/mchrag",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-24T18:12:58.801Z",
+    "topics": [
+      "arxiv",
+      "clustering",
+      "information-retrieval",
+      "local-first",
+      "onnx",
+      "python",
+      "semantic-search",
+      "sqlite"
+    ],
+    "readme_absorbed": "sahilahmed21/mchrag"
+  },
+  {
+    "id": 1510347515,
+    "full_name": "RiccardoSturla/tubesift",
+    "url": "https://github.com/RiccardoSturla/tubesift",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-24T18:12:59.920Z",
+    "topics": [],
+    "readme_absorbed": "RiccardoSturla/tubesift"
+  },
+  {
+    "id": 1510433602,
+    "full_name": "shreyanshjharia-wq/Exam-Planning",
+    "url": "https://github.com/shreyanshjharia-wq/Exam-Planning",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-24T18:13:01.133Z",
+    "topics": [],
+    "readme_absorbed": null
   }
 ]

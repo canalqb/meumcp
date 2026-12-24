@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1601 total, 491 validados free, 1110 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1604 total, 493 validados free, 1111 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1601
+version: 1604
 createdAt: 2026-12-24
 updatedAt: 2026-12-24
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-24T04:38:50.028Z
-> Total descoberto: 1601 | Validados (HTTP 200 + free): 491 | Pulados (licença paga/enterprise): 1110
+> Última execução: 2026-12-24T18:13:01.136Z
+> Total descoberto: 1604 | Validados (HTTP 200 + free): 493 | Pulados (licença paga/enterprise): 1111
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -512,6 +512,8 @@ updatedAt: 2026-12-24
 | BenFrohman/x-draft-queue | Python | 0 | MIT |  | [repo](https://github.com/BenFrohman/x-draft-queue) |
 | vanshsharma69/archive-doc-films | Python | 0 | MIT | claude, claude-code, claude-skill | [repo](https://github.com/vanshsharma69/archive-doc-films) |
 | Nayun716/deep-research-evidence-skill | Python | 0 | MIT |  | [repo](https://github.com/Nayun716/deep-research-evidence-skill) |
+| sahilahmed21/mchrag | Python | 0 | MIT | arxiv, clustering, information-retrieval | [repo](https://github.com/sahilahmed21/mchrag) |
+| RiccardoSturla/tubesift | Python | 0 | MIT |  | [repo](https://github.com/RiccardoSturla/tubesift) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1625,6 +1627,7 @@ updatedAt: 2026-12-24
 - RsGoksel/design-system-craft — licença: NOASSERTION
 - jaehyun010708/NewspaperAgent — licença: unknown
 - chineduKingsley/ExamVerse — licença: unknown
+- shreyanshjharia-wq/Exam-Planning — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
