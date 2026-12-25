@@ -302,6 +302,18 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-25T18:13:57.373Z | aavi4502-pixel/gate-da-planner | 0 | MIT | 200 |
+
+| 2026-12-25T18:13:58.335Z | greenpanda-lol/study-deck | 0 | MIT | 200 |
+
+| 2026-12-25T18:13:59.160Z | pradeep-0918/gate-da-2027-studio | 0 | MIT | 200 |
+
+| 2026-12-25T18:14:01.715Z | kahngjoonkoh/idea-skill | 0 | Apache-2.0 | 200 |
+
+| 2026-12-25T18:14:02.644Z | tao-lk/pytbci | 0 | Apache-2.0 | 200 |
+
+| 2026-12-25T18:14:03.664Z | chandan632/lets-learn-python | 0 | MIT | 200 |
+
 | 2026-12-25T04:19:23.945Z | xavl369/autonomous-research-agent | 0 | MIT | 200 |
 
 | 2026-12-25T04:19:24.890Z | kuroamescript/neon-band | 1 | MIT | 200 |

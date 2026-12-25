@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1608 total, 495 validados free, 1113 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1618 total, 501 validados free, 1117 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1608
+version: 1618
 createdAt: 2026-12-25
 updatedAt: 2026-12-25
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-25T04:19:24.892Z
-> Total descoberto: 1608 | Validados (HTTP 200 + free): 495 | Pulados (licença paga/enterprise): 1113
+> Última execução: 2026-12-25T18:14:03.667Z
+> Total descoberto: 1618 | Validados (HTTP 200 + free): 501 | Pulados (licença paga/enterprise): 1117
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -516,6 +516,12 @@ updatedAt: 2026-12-25
 | RiccardoSturla/tubesift | Python | 0 | MIT |  | [repo](https://github.com/RiccardoSturla/tubesift) |
 | xavl369/autonomous-research-agent | Python | 0 | MIT | ai-agents, claude, python | [repo](https://github.com/xavl369/autonomous-research-agent) |
 | kuroamescript/neon-band | TypeScript | 1 | MIT | anime, claude, claude-code | [repo](https://github.com/kuroamescript/neon-band) |
+| aavi4502-pixel/gate-da-planner | TypeScript | 0 | MIT |  | [repo](https://github.com/aavi4502-pixel/gate-da-planner) |
+| greenpanda-lol/study-deck | TypeScript | 0 | MIT |  | [repo](https://github.com/greenpanda-lol/study-deck) |
+| pradeep-0918/gate-da-2027-studio | Python | 0 | MIT | artificial-intelligence, data-science, gate-2027 | [repo](https://github.com/pradeep-0918/gate-da-2027-studio) |
+| kahngjoonkoh/idea-skill | Python | 0 | Apache-2.0 |  | [repo](https://github.com/kahngjoonkoh/idea-skill) |
+| tao-lk/pytbci | Python | 0 | Apache-2.0 | causal-forest, causal-inference, double-machine-learning | [repo](https://github.com/tao-lk/pytbci) |
+| chandan632/lets-learn-python | Python | 0 | MIT |  | [repo](https://github.com/chandan632/lets-learn-python) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1632,6 +1638,10 @@ updatedAt: 2026-12-25
 - shreyanshjharia-wq/Exam-Planning — licença: unknown
 - justinsung10192-cmyk/topic-locked-chatroom — licença: unknown
 - ASTHA80/CP-Solutions — licença: unknown
+- kanutyusef-special-grade/scalp-cooling-A6 — licença: unknown
+- hypnotox/paseo-workspace-titles — licença: AGPL-3.0
+- nelli46m/eurosat-transfer-learning — licença: unknown
+- VibhoreKumar/Mock_Interview — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
