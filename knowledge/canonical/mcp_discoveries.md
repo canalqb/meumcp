@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1604 total, 493 validados free, 1111 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1608 total, 495 validados free, 1113 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1604
-createdAt: 2026-12-24
-updatedAt: 2026-12-24
+version: 1608
+createdAt: 2026-12-25
+updatedAt: 2026-12-25
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-24T18:13:01.136Z
-> Total descoberto: 1604 | Validados (HTTP 200 + free): 493 | Pulados (licença paga/enterprise): 1111
+> Última execução: 2026-12-25T04:19:24.892Z
+> Total descoberto: 1608 | Validados (HTTP 200 + free): 495 | Pulados (licença paga/enterprise): 1113
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -514,6 +514,8 @@ updatedAt: 2026-12-24
 | Nayun716/deep-research-evidence-skill | Python | 0 | MIT |  | [repo](https://github.com/Nayun716/deep-research-evidence-skill) |
 | sahilahmed21/mchrag | Python | 0 | MIT | arxiv, clustering, information-retrieval | [repo](https://github.com/sahilahmed21/mchrag) |
 | RiccardoSturla/tubesift | Python | 0 | MIT |  | [repo](https://github.com/RiccardoSturla/tubesift) |
+| xavl369/autonomous-research-agent | Python | 0 | MIT | ai-agents, claude, python | [repo](https://github.com/xavl369/autonomous-research-agent) |
+| kuroamescript/neon-band | TypeScript | 1 | MIT | anime, claude, claude-code | [repo](https://github.com/kuroamescript/neon-band) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1628,6 +1630,8 @@ updatedAt: 2026-12-24
 - jaehyun010708/NewspaperAgent — licença: unknown
 - chineduKingsley/ExamVerse — licença: unknown
 - shreyanshjharia-wq/Exam-Planning — licença: unknown
+- justinsung10192-cmyk/topic-locked-chatroom — licença: unknown
+- ASTHA80/CP-Solutions — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

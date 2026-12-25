@@ -302,6 +302,10 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-25T04:19:23.945Z | xavl369/autonomous-research-agent | 0 | MIT | 200 |
+
+| 2026-12-25T04:19:24.890Z | kuroamescript/neon-band | 1 | MIT | 200 |
+
 | 2026-12-24T18:12:58.801Z | sahilahmed21/mchrag | 0 | MIT | 200 |
 
 | 2026-12-24T18:12:59.920Z | RiccardoSturla/tubesift | 0 | MIT | 200 |
