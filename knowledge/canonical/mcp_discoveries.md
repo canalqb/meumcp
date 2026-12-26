@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1618 total, 501 validados free, 1117 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1620 total, 503 validados free, 1117 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1618
-createdAt: 2026-12-25
-updatedAt: 2026-12-25
+version: 1620
+createdAt: 2026-12-26
+updatedAt: 2026-12-26
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-25T18:14:03.667Z
-> Total descoberto: 1618 | Validados (HTTP 200 + free): 501 | Pulados (licença paga/enterprise): 1117
+> Última execução: 2026-12-26T04:17:20.257Z
+> Total descoberto: 1620 | Validados (HTTP 200 + free): 503 | Pulados (licença paga/enterprise): 1117
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -522,6 +522,8 @@ updatedAt: 2026-12-25
 | kahngjoonkoh/idea-skill | Python | 0 | Apache-2.0 |  | [repo](https://github.com/kahngjoonkoh/idea-skill) |
 | tao-lk/pytbci | Python | 0 | Apache-2.0 | causal-forest, causal-inference, double-machine-learning | [repo](https://github.com/tao-lk/pytbci) |
 | chandan632/lets-learn-python | Python | 0 | MIT |  | [repo](https://github.com/chandan632/lets-learn-python) |
+| ankitpandey2708/ai-shorts-generator | Python | 0 | MIT |  | [repo](https://github.com/ankitpandey2708/ai-shorts-generator) |
+| BlackDiamond7376/AirForze | Python | 0 | MIT |  | [repo](https://github.com/BlackDiamond7376/AirForze) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 

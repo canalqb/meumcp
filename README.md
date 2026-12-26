@@ -302,6 +302,10 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-26T04:17:19.170Z | ankitpandey2708/ai-shorts-generator | 0 | MIT | 200 |
+
+| 2026-12-26T04:17:20.243Z | BlackDiamond7376/AirForze | 0 | MIT | 200 |
+
 | 2026-12-25T18:13:57.373Z | aavi4502-pixel/gate-da-planner | 0 | MIT | 200 |
 
 | 2026-12-25T18:13:58.335Z | greenpanda-lol/study-deck | 0 | MIT | 200 |

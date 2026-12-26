@@ -23393,5 +23393,31 @@
     "validated_at": "2026-12-25T18:14:03.664Z",
     "topics": [],
     "readme_absorbed": "chandan632/lets-learn-python"
+  },
+  {
+    "id": 1511902388,
+    "full_name": "ankitpandey2708/ai-shorts-generator",
+    "url": "https://github.com/ankitpandey2708/ai-shorts-generator",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-26T04:17:19.170Z",
+    "topics": [],
+    "readme_absorbed": null
+  },
+  {
+    "id": 1512040007,
+    "full_name": "BlackDiamond7376/AirForze",
+    "url": "https://github.com/BlackDiamond7376/AirForze",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-26T04:17:20.243Z",
+    "topics": [],
+    "readme_absorbed": "BlackDiamond7376/AirForze"
   }
 ]
