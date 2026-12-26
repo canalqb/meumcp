@@ -302,6 +302,14 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-26T17:14:25.838Z | Olexan-art/gllmolfar-cli | 0 | Apache-2.0 | 200 |
+
+| 2026-12-26T17:14:26.806Z | RafaelChatz/learn-once-skill | 0 | MIT | 200 |
+
+| 2026-12-26T17:14:30.571Z | ADITHYASNAIR2021/linkedin-video-factory | 0 | MIT | 200 |
+
+| 2026-12-26T17:14:31.496Z | biliplugins/wp-plugin-agent | 0 | MIT | 200 |
+
 | 2026-12-26T04:17:19.170Z | ankitpandey2708/ai-shorts-generator | 0 | MIT | 200 |
 
 | 2026-12-26T04:17:20.243Z | BlackDiamond7376/AirForze | 0 | MIT | 200 |

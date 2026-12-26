@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1620 total, 503 validados free, 1117 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1630 total, 507 validados free, 1123 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1620
+version: 1630
 createdAt: 2026-12-26
 updatedAt: 2026-12-26
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-26T04:17:20.257Z
-> Total descoberto: 1620 | Validados (HTTP 200 + free): 503 | Pulados (licença paga/enterprise): 1117
+> Última execução: 2026-12-26T17:14:34.499Z
+> Total descoberto: 1630 | Validados (HTTP 200 + free): 507 | Pulados (licença paga/enterprise): 1123
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -524,6 +524,10 @@ updatedAt: 2026-12-26
 | chandan632/lets-learn-python | Python | 0 | MIT |  | [repo](https://github.com/chandan632/lets-learn-python) |
 | ankitpandey2708/ai-shorts-generator | Python | 0 | MIT |  | [repo](https://github.com/ankitpandey2708/ai-shorts-generator) |
 | BlackDiamond7376/AirForze | Python | 0 | MIT |  | [repo](https://github.com/BlackDiamond7376/AirForze) |
+| Olexan-art/gllmolfar-cli | TypeScript | 0 | Apache-2.0 | cli, crawler, embeddings | [repo](https://github.com/Olexan-art/gllmolfar-cli) |
+| RafaelChatz/learn-once-skill | Python | 0 | MIT |  | [repo](https://github.com/RafaelChatz/learn-once-skill) |
+| ADITHYASNAIR2021/linkedin-video-factory | TypeScript | 0 | MIT | ai-agents, claude-code, ffmpeg | [repo](https://github.com/ADITHYASNAIR2021/linkedin-video-factory) |
+| biliplugins/wp-plugin-agent | Python | 0 | MIT |  | [repo](https://github.com/biliplugins/wp-plugin-agent) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1644,6 +1648,12 @@ updatedAt: 2026-12-26
 - hypnotox/paseo-workspace-titles — licença: AGPL-3.0
 - nelli46m/eurosat-transfer-learning — licença: unknown
 - VibhoreKumar/Mock_Interview — licença: unknown
+- ntua-el21026/bitemporal-tgn-advanced-ai — licença: unknown
+- Ykpern/notification-service — licença: unknown
+- WEBWATCH-AI/WEBWATCH-AI — licença: unknown
+- ws0325/gm3-design-skill — licença: NOASSERTION
+- Keisei-Akiya/algernon — licença: unknown
+- omkeshri4444/WEBWATCH-AI — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

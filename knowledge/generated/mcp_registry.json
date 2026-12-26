@@ -23419,5 +23419,163 @@
     "validated_at": "2026-12-26T04:17:20.243Z",
     "topics": [],
     "readme_absorbed": "BlackDiamond7376/AirForze"
+  },
+  {
+    "id": 1512694171,
+    "full_name": "Olexan-art/gllmolfar-cli",
+    "url": "https://github.com/Olexan-art/gllmolfar-cli",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "Apache-2.0",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-26T17:14:25.838Z",
+    "topics": [
+      "cli",
+      "crawler",
+      "embeddings",
+      "linux",
+      "mcp",
+      "pagerank",
+      "seo",
+      "technical-seo"
+    ],
+    "readme_absorbed": "Olexan-art/gllmolfar-cli"
+  },
+  {
+    "id": 1512472761,
+    "full_name": "RafaelChatz/learn-once-skill",
+    "url": "https://github.com/RafaelChatz/learn-once-skill",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-26T17:14:26.806Z",
+    "topics": [],
+    "readme_absorbed": "RafaelChatz/learn-once-skill"
+  },
+  {
+    "id": 1512723917,
+    "full_name": "ntua-el21026/bitemporal-tgn-advanced-ai",
+    "url": "https://github.com/ntua-el21026/bitemporal-tgn-advanced-ai",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-26T17:14:27.731Z",
+    "topics": [],
+    "readme_absorbed": "ntua-el21026/bitemporal-tgn-advanced-ai"
+  },
+  {
+    "id": 1512566822,
+    "full_name": "Ykpern/notification-service",
+    "url": "https://github.com/Ykpern/notification-service",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-26T17:14:28.813Z",
+    "topics": [
+      "backend-distributed",
+      "engineering-portfolio",
+      "python"
+    ],
+    "readme_absorbed": "Ykpern/notification-service"
+  },
+  {
+    "id": 1512761898,
+    "full_name": "WEBWATCH-AI/WEBWATCH-AI",
+    "url": "https://github.com/WEBWATCH-AI/WEBWATCH-AI",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-26T17:14:29.686Z",
+    "topics": [],
+    "readme_absorbed": "WEBWATCH-AI/WEBWATCH-AI"
+  },
+  {
+    "id": 1512772229,
+    "full_name": "ADITHYASNAIR2021/linkedin-video-factory",
+    "url": "https://github.com/ADITHYASNAIR2021/linkedin-video-factory",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-26T17:14:30.571Z",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "ffmpeg",
+      "linkedin",
+      "remotion",
+      "text-to-speech",
+      "video-generation",
+      "whisper"
+    ],
+    "readme_absorbed": "ADITHYASNAIR2021/linkedin-video-factory"
+  },
+  {
+    "id": 1512772012,
+    "full_name": "biliplugins/wp-plugin-agent",
+    "url": "https://github.com/biliplugins/wp-plugin-agent",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-26T17:14:31.496Z",
+    "topics": [],
+    "readme_absorbed": "biliplugins/wp-plugin-agent"
+  },
+  {
+    "id": 1512762256,
+    "full_name": "ws0325/gm3-design-skill",
+    "url": "https://github.com/ws0325/gm3-design-skill",
+    "language": "Python",
+    "stars": 0,
+    "license": "NOASSERTION",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-26T17:14:32.466Z",
+    "topics": [
+      "accessibility",
+      "adaptive-layout",
+      "agent-skills",
+      "material-design-3",
+      "ui-design"
+    ],
+    "readme_absorbed": "ws0325/gm3-design-skill"
+  },
+  {
+    "id": 1512377540,
+    "full_name": "Keisei-Akiya/algernon",
+    "url": "https://github.com/Keisei-Akiya/algernon",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-26T17:14:33.470Z",
+    "topics": [],
+    "readme_absorbed": "Keisei-Akiya/algernon"
+  },
+  {
+    "id": 1512729900,
+    "full_name": "omkeshri4444/WEBWATCH-AI",
+    "url": "https://github.com/omkeshri4444/WEBWATCH-AI",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-26T17:14:34.496Z",
+    "topics": [],
+    "readme_absorbed": "omkeshri4444/WEBWATCH-AI"
   }
 ]
