@@ -23577,5 +23577,80 @@
     "validated_at": "2026-12-26T17:14:34.496Z",
     "topics": [],
     "readme_absorbed": "omkeshri4444/WEBWATCH-AI"
+  },
+  {
+    "id": 1513306195,
+    "full_name": "wangmiao8798/hot-topic-talking-head-skill",
+    "url": "https://github.com/wangmiao8798/hot-topic-talking-head-skill",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-27T03:57:03.202Z",
+    "topics": [],
+    "readme_absorbed": "wangmiao8798/hot-topic-talking-head-skill"
+  },
+  {
+    "id": 1513294057,
+    "full_name": "AtticusZeller/show-me-change",
+    "url": "https://github.com/AtticusZeller/show-me-change",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-27T03:57:04.134Z",
+    "topics": [],
+    "readme_absorbed": "AtticusZeller/show-me-change"
+  },
+  {
+    "id": 1513276884,
+    "full_name": "goyaljai/one-minute-edge",
+    "url": "https://github.com/goyaljai/one-minute-edge",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-27T03:57:05.068Z",
+    "topics": [
+      "ai-agents",
+      "blender",
+      "educational-video",
+      "ffmpeg",
+      "hinglish",
+      "python",
+      "remotion",
+      "text-to-speech",
+      "video-generation"
+    ],
+    "readme_absorbed": "goyaljai/one-minute-edge"
+  },
+  {
+    "id": 1512866621,
+    "full_name": "princemathew10/goa-tourism-pulse",
+    "url": "https://github.com/princemathew10/goa-tourism-pulse",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-27T03:57:06.059Z",
+    "topics": [],
+    "readme_absorbed": "princemathew10/goa-tourism-pulse"
+  },
+  {
+    "id": 1513054300,
+    "full_name": "rahimshekh0505-jpg/Universal-Any-Topic-Cinematic-Studio",
+    "url": "https://github.com/rahimshekh0505-jpg/Universal-Any-Topic-Cinematic-Studio",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-27T03:57:06.960Z",
+    "topics": [],
+    "readme_absorbed": "rahimshekh0505-jpg/Universal-Any-Topic-Cinematic-Studio"
   }
 ]

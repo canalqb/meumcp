@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1630 total, 507 validados free, 1123 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1635 total, 508 validados free, 1127 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1630
-createdAt: 2026-12-26
-updatedAt: 2026-12-26
+version: 1635
+createdAt: 2026-12-27
+updatedAt: 2026-12-27
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-26T17:14:34.499Z
-> Total descoberto: 1630 | Validados (HTTP 200 + free): 507 | Pulados (licença paga/enterprise): 1123
+> Última execução: 2026-12-27T03:57:06.963Z
+> Total descoberto: 1635 | Validados (HTTP 200 + free): 508 | Pulados (licença paga/enterprise): 1127
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -528,6 +528,7 @@ updatedAt: 2026-12-26
 | RafaelChatz/learn-once-skill | Python | 0 | MIT |  | [repo](https://github.com/RafaelChatz/learn-once-skill) |
 | ADITHYASNAIR2021/linkedin-video-factory | TypeScript | 0 | MIT | ai-agents, claude-code, ffmpeg | [repo](https://github.com/ADITHYASNAIR2021/linkedin-video-factory) |
 | biliplugins/wp-plugin-agent | Python | 0 | MIT |  | [repo](https://github.com/biliplugins/wp-plugin-agent) |
+| wangmiao8798/hot-topic-talking-head-skill | Python | 0 | MIT |  | [repo](https://github.com/wangmiao8798/hot-topic-talking-head-skill) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1654,6 +1655,10 @@ updatedAt: 2026-12-26
 - ws0325/gm3-design-skill — licença: NOASSERTION
 - Keisei-Akiya/algernon — licença: unknown
 - omkeshri4444/WEBWATCH-AI — licença: unknown
+- AtticusZeller/show-me-change — licença: unknown
+- goyaljai/one-minute-edge — licença: unknown
+- princemathew10/goa-tourism-pulse — licença: unknown
+- rahimshekh0505-jpg/Universal-Any-Topic-Cinematic-Studio — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
