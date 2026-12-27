@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1635 total, 508 validados free, 1127 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1643 total, 511 validados free, 1132 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1635
+version: 1643
 createdAt: 2026-12-27
 updatedAt: 2026-12-27
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-27T03:57:06.963Z
-> Total descoberto: 1635 | Validados (HTTP 200 + free): 508 | Pulados (licença paga/enterprise): 1127
+> Última execução: 2026-12-27T17:43:09.074Z
+> Total descoberto: 1643 | Validados (HTTP 200 + free): 511 | Pulados (licença paga/enterprise): 1132
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -529,6 +529,9 @@ updatedAt: 2026-12-27
 | ADITHYASNAIR2021/linkedin-video-factory | TypeScript | 0 | MIT | ai-agents, claude-code, ffmpeg | [repo](https://github.com/ADITHYASNAIR2021/linkedin-video-factory) |
 | biliplugins/wp-plugin-agent | Python | 0 | MIT |  | [repo](https://github.com/biliplugins/wp-plugin-agent) |
 | wangmiao8798/hot-topic-talking-head-skill | Python | 0 | MIT |  | [repo](https://github.com/wangmiao8798/hot-topic-talking-head-skill) |
+| shobhitverma/driftogram | Python | 0 | Apache-2.0 |  | [repo](https://github.com/shobhitverma/driftogram) |
+| poornasaiprasanthbojanapu/ai-explainer-video-maker | Python | 0 | MIT |  | [repo](https://github.com/poornasaiprasanthbojanapu/ai-explainer-video-maker) |
+| uasneppy/support-bot | Python | 0 | MIT |  | [repo](https://github.com/uasneppy/support-bot) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1659,6 +1662,11 @@ updatedAt: 2026-12-27
 - goyaljai/one-minute-edge — licença: unknown
 - princemathew10/goa-tourism-pulse — licença: unknown
 - rahimshekh0505-jpg/Universal-Any-Topic-Cinematic-Studio — licença: unknown
+- kuntaivan07-tech/olx-vinted-telegram-parser — licença: unknown
+- laasyasreemacha2818/ece-word-roulette-app — licença: unknown
+- mdsadiq06/plotoftime-video-maker — licença: unknown
+- zhouyvming/Real-timeVisualizationDashboardforTrendingTopicsAcrosstheWeb — licença: unknown
+- mohansharma916/TopicVisualizer — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

@@ -302,6 +302,12 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-27T17:43:03.186Z | shobhitverma/driftogram | 0 | Apache-2.0 | 200 |
+
+| 2026-12-27T17:43:04.912Z | poornasaiprasanthbojanapu/ai-explainer-video-maker | 0 | MIT | 200 |
+
+| 2026-12-27T17:43:07.363Z | uasneppy/support-bot | 0 | MIT | 200 |
+
 | 2026-12-27T03:57:03.202Z | wangmiao8798/hot-topic-talking-head-skill | 0 | MIT | 200 |
 
 | 2026-12-26T17:14:25.838Z | Olexan-art/gllmolfar-cli | 0 | Apache-2.0 | 200 |
