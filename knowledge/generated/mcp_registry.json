@@ -23764,5 +23764,113 @@
     "validated_at": "2026-12-27T17:43:09.072Z",
     "topics": [],
     "readme_absorbed": "mohansharma916/TopicVisualizer"
+  },
+  {
+    "id": 1514564795,
+    "full_name": "rvijayagopalan-dev/learning-graph",
+    "url": "https://github.com/rvijayagopalan-dev/learning-graph",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-28T04:24:36.872Z",
+    "topics": [],
+    "readme_absorbed": "rvijayagopalan-dev/learning-graph"
+  },
+  {
+    "id": 1514597836,
+    "full_name": "Spirittocrack/hbpjmd",
+    "url": "https://github.com/Spirittocrack/hbpjmd",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-28T04:24:38.009Z",
+    "topics": [],
+    "readme_absorbed": "Spirittocrack/hbpjmd"
+  },
+  {
+    "id": 1514581144,
+    "full_name": "dfinance2005-a11y/pagehop",
+    "url": "https://github.com/dfinance2005-a11y/pagehop",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-28T04:24:39.376Z",
+    "topics": [],
+    "readme_absorbed": "dfinance2005-a11y/pagehop"
+  },
+  {
+    "id": 1514266939,
+    "full_name": "sammyview80/fast3d-shorts",
+    "url": "https://github.com/sammyview80/fast3d-shorts",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-28T04:24:40.421Z",
+    "topics": [
+      "3d",
+      "agent-skills",
+      "ai-agents",
+      "animation",
+      "explainer-video",
+      "path-tracing",
+      "python",
+      "shorts",
+      "text-to-video"
+    ],
+    "readme_absorbed": "sammyview80/fast3d-shorts"
+  },
+  {
+    "id": 1514562453,
+    "full_name": "chenningxi/topic-expert",
+    "url": "https://github.com/chenningxi/topic-expert",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-28T04:24:41.512Z",
+    "topics": [],
+    "readme_absorbed": "chenningxi/topic-expert"
+  },
+  {
+    "id": 1514539346,
+    "full_name": "amnn/pi-later",
+    "url": "https://github.com/amnn/pi-later",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "Apache-2.0",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-28T04:24:42.677Z",
+    "topics": [
+      "pi",
+      "pi-agent",
+      "pi-coding-agent",
+      "pi-extension",
+      "pi-package",
+      "prompt-queue"
+    ],
+    "readme_absorbed": "amnn/pi-later"
+  },
+  {
+    "id": 1514458118,
+    "full_name": "AnishTM8/IT-Help-Desk-Assistant",
+    "url": "https://github.com/AnishTM8/IT-Help-Desk-Assistant",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-28T04:24:43.811Z",
+    "topics": [],
+    "readme_absorbed": "AnishTM8/IT-Help-Desk-Assistant"
   }
 ]

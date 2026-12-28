@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1643 total, 511 validados free, 1132 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1650 total, 516 validados free, 1134 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1643
-createdAt: 2026-12-27
-updatedAt: 2026-12-27
+version: 1650
+createdAt: 2026-12-28
+updatedAt: 2026-12-28
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-27T17:43:09.074Z
-> Total descoberto: 1643 | Validados (HTTP 200 + free): 511 | Pulados (licença paga/enterprise): 1132
+> Última execução: 2026-12-28T04:24:43.814Z
+> Total descoberto: 1650 | Validados (HTTP 200 + free): 516 | Pulados (licença paga/enterprise): 1134
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -532,6 +532,11 @@ updatedAt: 2026-12-27
 | shobhitverma/driftogram | Python | 0 | Apache-2.0 |  | [repo](https://github.com/shobhitverma/driftogram) |
 | poornasaiprasanthbojanapu/ai-explainer-video-maker | Python | 0 | MIT |  | [repo](https://github.com/poornasaiprasanthbojanapu/ai-explainer-video-maker) |
 | uasneppy/support-bot | Python | 0 | MIT |  | [repo](https://github.com/uasneppy/support-bot) |
+| Spirittocrack/hbpjmd | Python | 0 | MIT |  | [repo](https://github.com/Spirittocrack/hbpjmd) |
+| dfinance2005-a11y/pagehop | TypeScript | 0 | MIT |  | [repo](https://github.com/dfinance2005-a11y/pagehop) |
+| sammyview80/fast3d-shorts | Python | 0 | MIT | 3d, agent-skills, ai-agents | [repo](https://github.com/sammyview80/fast3d-shorts) |
+| chenningxi/topic-expert | Python | 0 | MIT |  | [repo](https://github.com/chenningxi/topic-expert) |
+| amnn/pi-later | TypeScript | 0 | Apache-2.0 | pi, pi-agent, pi-coding-agent | [repo](https://github.com/amnn/pi-later) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1667,6 +1672,8 @@ updatedAt: 2026-12-27
 - mdsadiq06/plotoftime-video-maker — licença: unknown
 - zhouyvming/Real-timeVisualizationDashboardforTrendingTopicsAcrosstheWeb — licença: unknown
 - mohansharma916/TopicVisualizer — licença: unknown
+- rvijayagopalan-dev/learning-graph — licença: unknown
+- AnishTM8/IT-Help-Desk-Assistant — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

@@ -302,6 +302,16 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-28T04:24:38.009Z | Spirittocrack/hbpjmd | 0 | MIT | 200 |
+
+| 2026-12-28T04:24:39.376Z | dfinance2005-a11y/pagehop | 0 | MIT | 200 |
+
+| 2026-12-28T04:24:40.421Z | sammyview80/fast3d-shorts | 0 | MIT | 200 |
+
+| 2026-12-28T04:24:41.512Z | chenningxi/topic-expert | 0 | MIT | 200 |
+
+| 2026-12-28T04:24:42.677Z | amnn/pi-later | 0 | Apache-2.0 | 200 |
+
 | 2026-12-27T17:43:03.186Z | shobhitverma/driftogram | 0 | Apache-2.0 | 200 |
 
 | 2026-12-27T17:43:04.912Z | poornasaiprasanthbojanapu/ai-explainer-video-maker | 0 | MIT | 200 |
