@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1650 total, 516 validados free, 1134 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1659 total, 521 validados free, 1138 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1650
+version: 1659
 createdAt: 2026-12-28
 updatedAt: 2026-12-28
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-28T04:24:43.814Z
-> Total descoberto: 1650 | Validados (HTTP 200 + free): 516 | Pulados (licença paga/enterprise): 1134
+> Última execução: 2026-12-28T21:54:50.627Z
+> Total descoberto: 1659 | Validados (HTTP 200 + free): 521 | Pulados (licença paga/enterprise): 1138
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -537,6 +537,11 @@ updatedAt: 2026-12-28
 | sammyview80/fast3d-shorts | Python | 0 | MIT | 3d, agent-skills, ai-agents | [repo](https://github.com/sammyview80/fast3d-shorts) |
 | chenningxi/topic-expert | Python | 0 | MIT |  | [repo](https://github.com/chenningxi/topic-expert) |
 | amnn/pi-later | TypeScript | 0 | Apache-2.0 | pi, pi-agent, pi-coding-agent | [repo](https://github.com/amnn/pi-later) |
+| rick0101/llm_university_project | Python | 0 | MIT |  | [repo](https://github.com/rick0101/llm_university_project) |
+| MuhammadAbuzarKhakwani/feedbacklens | Python | 0 | MIT |  | [repo](https://github.com/MuhammadAbuzarKhakwani/feedbacklens) |
+| logeshlodi/learn-index | Python | 0 | MIT |  | [repo](https://github.com/logeshlodi/learn-index) |
+| lsszz2100/research-brief-kit | Python | 0 | MIT |  | [repo](https://github.com/lsszz2100/research-brief-kit) |
+| anthonygsilver/localwiki | Python | 0 | MIT |  | [repo](https://github.com/anthonygsilver/localwiki) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1674,6 +1679,10 @@ updatedAt: 2026-12-28
 - mohansharma916/TopicVisualizer — licença: unknown
 - rvijayagopalan-dev/learning-graph — licença: unknown
 - AnishTM8/IT-Help-Desk-Assistant — licença: unknown
+- aboodfayyad8-cyber/news — licença: unknown
+- yildizmurat/PinescriptDownloader — licença: unknown
+- stroumpfai/mqtt-dashboard — licença: unknown
+- HNTRADERS/reviewlens-ai — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

@@ -302,6 +302,16 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-28T21:54:42.900Z | rick0101/llm_university_project | 0 | MIT | 200 |
+
+| 2026-12-28T21:54:44.873Z | MuhammadAbuzarKhakwani/feedbacklens | 0 | MIT | 200 |
+
+| 2026-12-28T21:54:46.837Z | logeshlodi/learn-index | 0 | MIT | 200 |
+
+| 2026-12-28T21:54:47.758Z | lsszz2100/research-brief-kit | 0 | MIT | 200 |
+
+| 2026-12-28T21:54:49.666Z | anthonygsilver/localwiki | 0 | MIT | 200 |
+
 | 2026-12-28T04:24:38.009Z | Spirittocrack/hbpjmd | 0 | MIT | 200 |
 
 | 2026-12-28T04:24:39.376Z | dfinance2005-a11y/pagehop | 0 | MIT | 200 |
