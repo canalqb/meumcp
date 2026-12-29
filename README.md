@@ -302,6 +302,14 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-29T05:40:38.225Z | PortalBaconJ/TopicosBI-proyecto-mongodb-A | 0 | MIT | 200 |
+
+| 2026-12-29T05:40:41.163Z | DhruvDagarREAL/CounterProofs | 0 | MIT | 200 |
+
+| 2026-12-29T05:40:45.388Z | sanjay-s-far/Kafka-MAT | 0 | Apache-2.0 | 200 |
+
+| 2026-12-29T05:40:46.340Z | RisingBlind/agent-briefing-team | 0 | MIT | 200 |
+
 | 2026-12-28T21:54:42.900Z | rick0101/llm_university_project | 0 | MIT | 200 |
 
 | 2026-12-28T21:54:44.873Z | MuhammadAbuzarKhakwani/feedbacklens | 0 | MIT | 200 |

@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1659 total, 521 validados free, 1138 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1670 total, 525 validados free, 1145 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1659
-createdAt: 2026-12-28
-updatedAt: 2026-12-28
+version: 1670
+createdAt: 2026-12-29
+updatedAt: 2026-12-29
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-28T21:54:50.627Z
-> Total descoberto: 1659 | Validados (HTTP 200 + free): 521 | Pulados (licença paga/enterprise): 1138
+> Última execução: 2026-12-29T05:40:47.405Z
+> Total descoberto: 1670 | Validados (HTTP 200 + free): 525 | Pulados (licença paga/enterprise): 1145
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -542,6 +542,10 @@ updatedAt: 2026-12-28
 | logeshlodi/learn-index | Python | 0 | MIT |  | [repo](https://github.com/logeshlodi/learn-index) |
 | lsszz2100/research-brief-kit | Python | 0 | MIT |  | [repo](https://github.com/lsszz2100/research-brief-kit) |
 | anthonygsilver/localwiki | Python | 0 | MIT |  | [repo](https://github.com/anthonygsilver/localwiki) |
+| PortalBaconJ/TopicosBI-proyecto-mongodb-A | Python | 0 | MIT |  | [repo](https://github.com/PortalBaconJ/TopicosBI-proyecto-mongodb-A) |
+| DhruvDagarREAL/CounterProofs | TypeScript | 0 | MIT |  | [repo](https://github.com/DhruvDagarREAL/CounterProofs) |
+| sanjay-s-far/Kafka-MAT | TypeScript | 0 | Apache-2.0 | alerting, apache-kafka, consumer-lag | [repo](https://github.com/sanjay-s-far/Kafka-MAT) |
+| RisingBlind/agent-briefing-team | Python | 0 | MIT |  | [repo](https://github.com/RisingBlind/agent-briefing-team) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1683,6 +1687,13 @@ updatedAt: 2026-12-28
 - yildizmurat/PinescriptDownloader — licença: unknown
 - stroumpfai/mqtt-dashboard — licença: unknown
 - HNTRADERS/reviewlens-ai — licença: unknown
+- yixianghuang2005/sdd-final-topic3 — licença: unknown
+- Deerislands/topic4 — licença: unknown
+- zhixx0830/sdd-final-topic3 — licença: unknown
+- nb26101-beep/SLR-on-PhD-Topic — licença: unknown
+- Jackliu-teadrinker/huxiu-topic-radar — licença: NOASSERTION
+- MatibeJeremy/order-service — licença: unknown
+- yildizmurat/PinescriptDownloader — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
