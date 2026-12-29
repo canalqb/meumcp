@@ -302,6 +302,8 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-29T19:32:19.462Z | Engr-AmmarHassan/Editor-Director-Skill | 1 | MIT | 200 |
+
 | 2026-12-29T05:40:38.225Z | PortalBaconJ/TopicosBI-proyecto-mongodb-A | 0 | MIT | 200 |
 
 | 2026-12-29T05:40:41.163Z | DhruvDagarREAL/CounterProofs | 0 | MIT | 200 |
