@@ -302,6 +302,14 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-30T18:57:38.552Z | CyberDi3go/PenguinFrameSorter | 1 | GPL-3.0 | 200 |
+
+| 2026-12-30T18:57:44.546Z | realYanming/yanming-media | 0 | MIT | 200 |
+
+| 2026-12-30T18:57:52.161Z | bhaweshtibrewal/knowledge-base-engineer-agent | 0 | Apache-2.0 | 200 |
+
+| 2026-12-30T18:57:53.207Z | bamba-tsss/dran | 0 | MIT | 200 |
+
 | 2026-12-30T04:41:07.206Z | vic-work001/vic-ai-topic-skill | 0 | MIT | 200 |
 
 | 2026-12-30T04:41:08.127Z | Statera-Workshop/FEAT_SemiDense_TopicFM | 0 | MIT | 200 |

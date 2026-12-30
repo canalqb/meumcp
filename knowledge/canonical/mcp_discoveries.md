@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1683 total, 528 validados free, 1155 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1702 total, 532 validados free, 1170 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1683
+version: 1702
 createdAt: 2026-12-30
 updatedAt: 2026-12-30
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-30T04:41:11.854Z
-> Total descoberto: 1683 | Validados (HTTP 200 + free): 528 | Pulados (licença paga/enterprise): 1155
+> Última execução: 2026-12-30T18:57:53.209Z
+> Total descoberto: 1702 | Validados (HTTP 200 + free): 532 | Pulados (licença paga/enterprise): 1170
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -549,6 +549,10 @@ updatedAt: 2026-12-30
 | Engr-AmmarHassan/Editor-Director-Skill | Python | 1 | MIT |  | [repo](https://github.com/Engr-AmmarHassan/Editor-Director-Skill) |
 | vic-work001/vic-ai-topic-skill | Python | 0 | MIT |  | [repo](https://github.com/vic-work001/vic-ai-topic-skill) |
 | Statera-Workshop/FEAT_SemiDense_TopicFM | Python | 0 | MIT |  | [repo](https://github.com/Statera-Workshop/FEAT_SemiDense_TopicFM) |
+| CyberDi3go/PenguinFrameSorter | Python | 1 | GPL-3.0 |  | [repo](https://github.com/CyberDi3go/PenguinFrameSorter) |
+| realYanming/yanming-media | Python | 0 | MIT | agent-skills, ai-workflows, chinese-writing | [repo](https://github.com/realYanming/yanming-media) |
+| bhaweshtibrewal/knowledge-base-engineer-agent | Python | 0 | Apache-2.0 | agent-skills, ai-agent-skills, ai-memory | [repo](https://github.com/bhaweshtibrewal/knowledge-base-engineer-agent) |
+| bamba-tsss/dran | TypeScript | 0 | MIT | android, claude, expo | [repo](https://github.com/bamba-tsss/dran) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1707,6 +1711,21 @@ updatedAt: 2026-12-30
 - MinaryHub/global-topic-pulse-3d — licença: unknown
 - ue0xt/Topic-Explainer — licença: unknown
 - gleissontrindade-dotcom/topicos-matematica-1-trabalho-2 — licença: unknown
+- CortezCuzcoAngel/TopicosBI-proyecto-mongodb-A — licença: unknown
+- zsn25/ontopic — licença: unknown
+- jakebg321/paper-triage — licença: unknown
+- nishant-dd-24/next-topic — licença: unknown
+- apatil7123-bot/genai-study-assistant — licença: unknown
+- Priyansh-15/thentree — licença: unknown
+- M1CH4L9/drive-ready — licença: unknown
+- Vishvjit313/News-Intelligence-Topic-Discovery-System — licença: unknown
+- EkolojiCode/CF_FreqTasks — licença: unknown
+- mimasek135/Assignment2-Sports — licença: unknown
+- shubhamsharma2004/topic-social-feed — licença: unknown
+- johanycortorreal/ai-counseling-topics — licença: unknown
+- NiranjanS8/twigmark — licença: unknown
+- gyanbhardwaj021/syntax_rush_players — licença: unknown
+- 22-Amrutha/tidewatch — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
