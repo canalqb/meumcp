@@ -302,6 +302,10 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-30T04:41:07.206Z | vic-work001/vic-ai-topic-skill | 0 | MIT | 200 |
+
+| 2026-12-30T04:41:08.127Z | Statera-Workshop/FEAT_SemiDense_TopicFM | 0 | MIT | 200 |
+
 | 2026-12-29T19:32:19.462Z | Engr-AmmarHassan/Editor-Director-Skill | 1 | MIT | 200 |
 
 | 2026-12-29T05:40:38.225Z | PortalBaconJ/TopicosBI-proyecto-mongodb-A | 0 | MIT | 200 |

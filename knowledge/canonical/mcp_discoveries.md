@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1677 total, 526 validados free, 1151 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1683 total, 528 validados free, 1155 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1677
-createdAt: 2026-12-29
-updatedAt: 2026-12-29
+version: 1683
+createdAt: 2026-12-30
+updatedAt: 2026-12-30
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-29T19:32:23.728Z
-> Total descoberto: 1677 | Validados (HTTP 200 + free): 526 | Pulados (licença paga/enterprise): 1151
+> Última execução: 2026-12-30T04:41:11.854Z
+> Total descoberto: 1683 | Validados (HTTP 200 + free): 528 | Pulados (licença paga/enterprise): 1155
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -547,6 +547,8 @@ updatedAt: 2026-12-29
 | sanjay-s-far/Kafka-MAT | TypeScript | 0 | Apache-2.0 | alerting, apache-kafka, consumer-lag | [repo](https://github.com/sanjay-s-far/Kafka-MAT) |
 | RisingBlind/agent-briefing-team | Python | 0 | MIT |  | [repo](https://github.com/RisingBlind/agent-briefing-team) |
 | Engr-AmmarHassan/Editor-Director-Skill | Python | 1 | MIT |  | [repo](https://github.com/Engr-AmmarHassan/Editor-Director-Skill) |
+| vic-work001/vic-ai-topic-skill | Python | 0 | MIT |  | [repo](https://github.com/vic-work001/vic-ai-topic-skill) |
+| Statera-Workshop/FEAT_SemiDense_TopicFM | Python | 0 | MIT |  | [repo](https://github.com/Statera-Workshop/FEAT_SemiDense_TopicFM) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1701,6 +1703,10 @@ updatedAt: 2026-12-29
 - mattsta/infocabulator — licença: unknown
 - sam0ed/session-router — licença: unknown
 - pg949919-sudo/studymate-ai — licença: NOASSERTION
+- jhonatanEfrain/TopicosBI-proyecto-mongodb — licença: unknown
+- MinaryHub/global-topic-pulse-3d — licença: unknown
+- ue0xt/Topic-Explainer — licença: unknown
+- gleissontrindade-dotcom/topicos-matematica-1-trabalho-2 — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 
