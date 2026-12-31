@@ -302,6 +302,14 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-31T04:46:36.678Z | Xuzhen-Li/topic-to-keynote | 0 | MIT | 200 |
+
+| 2026-12-31T04:46:39.206Z | Archiewarious/channelworks-open | 0 | MIT | 200 |
+
+| 2026-12-31T04:46:40.811Z | SoledadAki/ros2-bag-peek | 0 | MIT | 200 |
+
+| 2026-12-31T04:46:42.553Z | airdrophunterph/reelforge | 0 | MIT | 200 |
+
 | 2026-12-30T18:57:38.552Z | CyberDi3go/PenguinFrameSorter | 1 | GPL-3.0 | 200 |
 
 | 2026-12-30T18:57:44.546Z | realYanming/yanming-media | 0 | MIT | 200 |

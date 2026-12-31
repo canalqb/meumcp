@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1702 total, 532 validados free, 1170 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1712 total, 536 validados free, 1176 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1702
-createdAt: 2026-12-30
-updatedAt: 2026-12-30
+version: 1712
+createdAt: 2026-12-31
+updatedAt: 2026-12-31
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-30T18:57:53.209Z
-> Total descoberto: 1702 | Validados (HTTP 200 + free): 532 | Pulados (licença paga/enterprise): 1170
+> Última execução: 2026-12-31T04:46:44.256Z
+> Total descoberto: 1712 | Validados (HTTP 200 + free): 536 | Pulados (licença paga/enterprise): 1176
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -553,6 +553,10 @@ updatedAt: 2026-12-30
 | realYanming/yanming-media | Python | 0 | MIT | agent-skills, ai-workflows, chinese-writing | [repo](https://github.com/realYanming/yanming-media) |
 | bhaweshtibrewal/knowledge-base-engineer-agent | Python | 0 | Apache-2.0 | agent-skills, ai-agent-skills, ai-memory | [repo](https://github.com/bhaweshtibrewal/knowledge-base-engineer-agent) |
 | bamba-tsss/dran | TypeScript | 0 | MIT | android, claude, expo | [repo](https://github.com/bamba-tsss/dran) |
+| Xuzhen-Li/topic-to-keynote | Python | 0 | MIT |  | [repo](https://github.com/Xuzhen-Li/topic-to-keynote) |
+| Archiewarious/channelworks-open | Python | 0 | MIT | ai-agents, aiogram, anthropic | [repo](https://github.com/Archiewarious/channelworks-open) |
+| SoledadAki/ros2-bag-peek | Python | 0 | MIT | python, robotics, ros2 | [repo](https://github.com/SoledadAki/ros2-bag-peek) |
+| airdrophunterph/reelforge | TypeScript | 0 | MIT | ai-video, animation, claude-code | [repo](https://github.com/airdrophunterph/reelforge) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1726,6 +1730,12 @@ updatedAt: 2026-12-30
 - NiranjanS8/twigmark — licença: unknown
 - gyanbhardwaj021/syntax_rush_players — licença: unknown
 - 22-Amrutha/tidewatch — licença: unknown
+- dchugdend241-dot/TopicosBI-proyecto-mongodb-A — licença: unknown
+- BagoviOfficial/NewsByTopic — licença: unknown
+- FernandoBEAR/proyectoTopicosBI — licença: unknown
+- jafarmomin373-ux/StudyMate — licença: unknown
+- rt956gh-crypto/SDD-topic-1 — licença: unknown
+- iapqb/ai-literacy-questions — licença: CC-BY-4.0
 
 ## MCPs inválidos (HTTP != 200)
 
