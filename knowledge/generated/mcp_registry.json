@@ -24774,5 +24774,128 @@
       "quiz"
     ],
     "readme_absorbed": "iapqb/ai-literacy-questions"
+  },
+  {
+    "id": 1519855271,
+    "full_name": "stevecastledine72/topic-shelf",
+    "url": "https://github.com/stevecastledine72/topic-shelf",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-31T19:25:30.183Z",
+    "topics": [],
+    "readme_absorbed": "stevecastledine72/topic-shelf"
+  },
+  {
+    "id": 1519807295,
+    "full_name": "Ritz407/proofmaths",
+    "url": "https://github.com/Ritz407/proofmaths",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-31T19:25:31.220Z",
+    "topics": [],
+    "readme_absorbed": "Ritz407/proofmaths"
+  },
+  {
+    "id": 1519811540,
+    "full_name": "ZiadIbraheem-Dev/Youtube-Trending-Topic-Uploader",
+    "url": "https://github.com/ZiadIbraheem-Dev/Youtube-Trending-Topic-Uploader",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-31T19:25:31.958Z",
+    "topics": [],
+    "readme_absorbed": null
+  },
+  {
+    "id": 1519826294,
+    "full_name": "Ronii-web/dokan-save",
+    "url": "https://github.com/Ronii-web/dokan-save",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-31T19:25:32.758Z",
+    "topics": [],
+    "readme_absorbed": "Ronii-web/dokan-save"
+  },
+  {
+    "id": 1519758582,
+    "full_name": "luckhchr/image_analyzer",
+    "url": "https://github.com/luckhchr/image_analyzer",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "EUPL-1.2",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-31T19:25:33.645Z",
+    "topics": [],
+    "readme_absorbed": "luckhchr/image_analyzer"
+  },
+  {
+    "id": 1519421739,
+    "full_name": "k-vithalw/DSA-Solutions",
+    "url": "https://github.com/k-vithalw/DSA-Solutions",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-31T19:25:34.517Z",
+    "topics": [],
+    "readme_absorbed": "k-vithalw/DSA-Solutions"
+  },
+  {
+    "id": 1519801086,
+    "full_name": "asiyenurd/yorum-radari",
+    "url": "https://github.com/asiyenurd/yorum-radari",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-31T19:25:35.443Z",
+    "topics": [
+      "app-reviews",
+      "javascript",
+      "scikit-learn",
+      "text-classification",
+      "turkish-nlp"
+    ],
+    "readme_absorbed": "asiyenurd/yorum-radari"
+  },
+  {
+    "id": 1519798162,
+    "full_name": "iamhirusha/paper-collage-history-video",
+    "url": "https://github.com/iamhirusha/paper-collage-history-video",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2026-12-31T19:25:36.401Z",
+    "topics": [],
+    "readme_absorbed": "iamhirusha/paper-collage-history-video"
+  },
+  {
+    "id": 1519790730,
+    "full_name": "jahnavitonduru/ai-research-assistant",
+    "url": "https://github.com/jahnavitonduru/ai-research-assistant",
+    "language": "Python",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2026-12-31T19:25:37.356Z",
+    "topics": [],
+    "readme_absorbed": "jahnavitonduru/ai-research-assistant"
   }
 ]

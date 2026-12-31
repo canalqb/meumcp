@@ -302,6 +302,14 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2026-12-31T19:25:31.220Z | Ritz407/proofmaths | 0 | MIT | 200 |
+
+| 2026-12-31T19:25:32.758Z | Ronii-web/dokan-save | 0 | MIT | 200 |
+
+| 2026-12-31T19:25:35.443Z | asiyenurd/yorum-radari | 0 | MIT | 200 |
+
+| 2026-12-31T19:25:36.401Z | iamhirusha/paper-collage-history-video | 0 | MIT | 200 |
+
 | 2026-12-31T04:46:36.678Z | Xuzhen-Li/topic-to-keynote | 0 | MIT | 200 |
 
 | 2026-12-31T04:46:39.206Z | Archiewarious/channelworks-open | 0 | MIT | 200 |
