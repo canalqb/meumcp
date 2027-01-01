@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1721 total, 540 validados free, 1181 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1726 total, 544 validados free, 1182 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1721
-createdAt: 2026-12-31
-updatedAt: 2026-12-31
+version: 1726
+createdAt: 2027-01-01
+updatedAt: 2027-01-01
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2026-12-31T19:25:37.359Z
-> Total descoberto: 1721 | Validados (HTTP 200 + free): 540 | Pulados (licença paga/enterprise): 1181
+> Última execução: 2027-01-01T05:01:45.927Z
+> Total descoberto: 1726 | Validados (HTTP 200 + free): 544 | Pulados (licença paga/enterprise): 1182
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -561,6 +561,10 @@ updatedAt: 2026-12-31
 | Ronii-web/dokan-save | TypeScript | 0 | MIT |  | [repo](https://github.com/Ronii-web/dokan-save) |
 | asiyenurd/yorum-radari | Python | 0 | MIT | app-reviews, javascript, scikit-learn | [repo](https://github.com/asiyenurd/yorum-radari) |
 | iamhirusha/paper-collage-history-video | Python | 0 | MIT |  | [repo](https://github.com/iamhirusha/paper-collage-history-video) |
+| rxliuli/ai-feed-filter | TypeScript | 0 | GPL-3.0 | ai-filter, browser-extension, chrome-extension | [repo](https://github.com/rxliuli/ai-feed-filter) |
+| zzw-rgb/yolov26_topic_ws | Python | 0 | Apache-2.0 |  | [repo](https://github.com/zzw-rgb/yolov26_topic_ws) |
+| robokicky/songbrowser | TypeScript | 1 | MIT |  | [repo](https://github.com/robokicky/songbrowser) |
+| poornasaiprasanthbojanapu/AI-Video-Editor | Python | 0 | MIT |  | [repo](https://github.com/poornasaiprasanthbojanapu/AI-Video-Editor) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1745,6 +1749,7 @@ updatedAt: 2026-12-31
 - luckhchr/image_analyzer — licença: EUPL-1.2
 - k-vithalw/DSA-Solutions — licença: unknown
 - jahnavitonduru/ai-research-assistant — licença: unknown
+- NandkishorThakare/Research-Agent — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

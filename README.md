@@ -302,6 +302,14 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2027-01-01T05:01:41.956Z | rxliuli/ai-feed-filter | 0 | GPL-3.0 | 200 |
+
+| 2027-01-01T05:01:42.928Z | zzw-rgb/yolov26_topic_ws | 0 | Apache-2.0 | 200 |
+
+| 2027-01-01T05:01:43.973Z | robokicky/songbrowser | 1 | MIT | 200 |
+
+| 2027-01-01T05:01:44.927Z | poornasaiprasanthbojanapu/AI-Video-Editor | 0 | MIT | 200 |
+
 | 2026-12-31T19:25:31.220Z | Ritz407/proofmaths | 0 | MIT | 200 |
 
 | 2026-12-31T19:25:32.758Z | Ronii-web/dokan-save | 0 | MIT | 200 |

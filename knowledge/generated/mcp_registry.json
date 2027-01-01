@@ -24897,5 +24897,78 @@
     "validated_at": "2026-12-31T19:25:37.356Z",
     "topics": [],
     "readme_absorbed": "jahnavitonduru/ai-research-assistant"
+  },
+  {
+    "id": 1520184452,
+    "full_name": "rxliuli/ai-feed-filter",
+    "url": "https://github.com/rxliuli/ai-feed-filter",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "GPL-3.0",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2027-01-01T05:01:41.956Z",
+    "topics": [
+      "ai-filter",
+      "browser-extension",
+      "chrome-extension",
+      "firefox-addon",
+      "reddit",
+      "twitter",
+      "wxt"
+    ],
+    "readme_absorbed": "rxliuli/ai-feed-filter"
+  },
+  {
+    "id": 1520184472,
+    "full_name": "zzw-rgb/yolov26_topic_ws",
+    "url": "https://github.com/zzw-rgb/yolov26_topic_ws",
+    "language": "Python",
+    "stars": 0,
+    "license": "Apache-2.0",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2027-01-01T05:01:42.928Z",
+    "topics": [],
+    "readme_absorbed": "zzw-rgb/yolov26_topic_ws"
+  },
+  {
+    "id": 1520134710,
+    "full_name": "robokicky/songbrowser",
+    "url": "https://github.com/robokicky/songbrowser",
+    "language": "TypeScript",
+    "stars": 1,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2027-01-01T05:01:43.973Z",
+    "topics": [],
+    "readme_absorbed": "robokicky/songbrowser"
+  },
+  {
+    "id": 1520144768,
+    "full_name": "poornasaiprasanthbojanapu/AI-Video-Editor",
+    "url": "https://github.com/poornasaiprasanthbojanapu/AI-Video-Editor",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2027-01-01T05:01:44.927Z",
+    "topics": [],
+    "readme_absorbed": "poornasaiprasanthbojanapu/AI-Video-Editor"
+  },
+  {
+    "id": 1520136481,
+    "full_name": "NandkishorThakare/Research-Agent",
+    "url": "https://github.com/NandkishorThakare/Research-Agent",
+    "language": "Python",
+    "stars": 1,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2027-01-01T05:01:45.923Z",
+    "topics": [],
+    "readme_absorbed": "NandkishorThakare/Research-Agent"
   }
 ]
