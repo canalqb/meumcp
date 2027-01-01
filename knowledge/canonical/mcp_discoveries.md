@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1726 total, 544 validados free, 1182 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1733 total, 548 validados free, 1185 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1726
+version: 1733
 createdAt: 2027-01-01
 updatedAt: 2027-01-01
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2027-01-01T05:01:45.927Z
-> Total descoberto: 1726 | Validados (HTTP 200 + free): 544 | Pulados (licença paga/enterprise): 1182
+> Última execução: 2027-01-01T19:22:04.788Z
+> Total descoberto: 1733 | Validados (HTTP 200 + free): 548 | Pulados (licença paga/enterprise): 1185
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -565,6 +565,10 @@ updatedAt: 2027-01-01
 | zzw-rgb/yolov26_topic_ws | Python | 0 | Apache-2.0 |  | [repo](https://github.com/zzw-rgb/yolov26_topic_ws) |
 | robokicky/songbrowser | TypeScript | 1 | MIT |  | [repo](https://github.com/robokicky/songbrowser) |
 | poornasaiprasanthbojanapu/AI-Video-Editor | Python | 0 | MIT |  | [repo](https://github.com/poornasaiprasanthbojanapu/AI-Video-Editor) |
+| alfredang/LahLahMarketing | TypeScript | 0 | MIT | agentic-ai, ai-agents, claude-code | [repo](https://github.com/alfredang/LahLahMarketing) |
+| abdelrahman-systems/personal_kb | Python | 0 | MIT | embeddings, entity-extraction, fastapi | [repo](https://github.com/abdelrahman-systems/personal_kb) |
+| imka91/evfilter-cli | TypeScript | 0 | MIT | cli, eth-getlogs, ethereum | [repo](https://github.com/imka91/evfilter-cli) |
+| Ashishpatel2321/linkedin-ai-studio | Python | 0 | MIT | ai-agents, automation, edge-tts | [repo](https://github.com/Ashishpatel2321/linkedin-ai-studio) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1750,6 +1754,9 @@ updatedAt: 2027-01-01
 - k-vithalw/DSA-Solutions — licença: unknown
 - jahnavitonduru/ai-research-assistant — licença: unknown
 - NandkishorThakare/Research-Agent — licença: unknown
+- gm24680/security-plus-practice-lab — licença: unknown
+- nmajufavour16/VideoAgent-Engine — licença: unknown
+- zara-amir/topic-engine — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

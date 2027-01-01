@@ -302,6 +302,14 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2027-01-01T19:21:59.068Z | alfredang/LahLahMarketing | 0 | MIT | 200 |
+
+| 2027-01-01T19:22:00.015Z | abdelrahman-systems/personal_kb | 0 | MIT | 200 |
+
+| 2027-01-01T19:22:00.922Z | imka91/evfilter-cli | 0 | MIT | 200 |
+
+| 2027-01-01T19:22:01.990Z | Ashishpatel2321/linkedin-ai-studio | 0 | MIT | 200 |
+
 | 2027-01-01T05:01:41.956Z | rxliuli/ai-feed-filter | 0 | GPL-3.0 | 200 |
 
 | 2027-01-01T05:01:42.928Z | zzw-rgb/yolov26_topic_ws | 0 | Apache-2.0 | 200 |
