@@ -25114,5 +25114,50 @@
     "validated_at": "2027-01-01T19:22:04.785Z",
     "topics": [],
     "readme_absorbed": null
+  },
+  {
+    "id": 1521299242,
+    "full_name": "jpjuancho56-cpu/local-lingo",
+    "url": "https://github.com/jpjuancho56-cpu/local-lingo",
+    "language": "TypeScript",
+    "stars": 0,
+    "license": "unknown",
+    "license_free": false,
+    "http_status": 200,
+    "validated_at": "2027-01-02T04:35:58.144Z",
+    "topics": [],
+    "readme_absorbed": null
+  },
+  {
+    "id": 1521216728,
+    "full_name": "natsu1211/GameDevelopKnowledgeBase",
+    "url": "https://github.com/natsu1211/GameDevelopKnowledgeBase",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2027-01-02T04:35:59.022Z",
+    "topics": [],
+    "readme_absorbed": "natsu1211/GameDevelopKnowledgeBase"
+  },
+  {
+    "id": 1521241046,
+    "full_name": "aceliu451-pixel/transcribe-podcast",
+    "url": "https://github.com/aceliu451-pixel/transcribe-podcast",
+    "language": "Python",
+    "stars": 0,
+    "license": "MIT",
+    "license_free": true,
+    "http_status": 200,
+    "validated_at": "2027-01-02T04:35:59.829Z",
+    "topics": [
+      "agent-skills",
+      "podcast",
+      "python",
+      "subtitles",
+      "transcription"
+    ],
+    "readme_absorbed": "aceliu451-pixel/transcribe-podcast"
   }
 ]

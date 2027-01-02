@@ -2,20 +2,20 @@
 id: mcp_discoveries
 title: Descobertas MCP - Keyhunter GitHub
 category: mcp-tools
-description: MCPs descobertos pelo keyhunter (1733 total, 548 validados free, 1185 pulados/pago)
+description: MCPs descobertos pelo keyhunter (1736 total, 550 validados free, 1186 pulados/pago)
 priority: 85
 scope: global
 tags: [mcp, discovery, github, automated, free, open-source]
 author: meumcp-keyhunter
-version: 1733
-createdAt: 2027-01-01
-updatedAt: 2027-01-01
+version: 1736
+createdAt: 2027-01-02
+updatedAt: 2027-01-02
 ---
 
 # Descobertas MCP — Keyhunter GitHub (12h cycle)
 
-> Última execução: 2027-01-01T19:22:04.788Z
-> Total descoberto: 1733 | Validados (HTTP 200 + free): 548 | Pulados (licença paga/enterprise): 1185
+> Última execução: 2027-01-02T04:35:59.832Z
+> Total descoberto: 1736 | Validados (HTTP 200 + free): 550 | Pulados (licença paga/enterprise): 1186
 
 ## MCPs descobertos (gratuitos + validados HTTP 200)
 
@@ -569,6 +569,8 @@ updatedAt: 2027-01-01
 | abdelrahman-systems/personal_kb | Python | 0 | MIT | embeddings, entity-extraction, fastapi | [repo](https://github.com/abdelrahman-systems/personal_kb) |
 | imka91/evfilter-cli | TypeScript | 0 | MIT | cli, eth-getlogs, ethereum | [repo](https://github.com/imka91/evfilter-cli) |
 | Ashishpatel2321/linkedin-ai-studio | Python | 0 | MIT | ai-agents, automation, edge-tts | [repo](https://github.com/Ashishpatel2321/linkedin-ai-studio) |
+| natsu1211/GameDevelopKnowledgeBase | Python | 0 | MIT |  | [repo](https://github.com/natsu1211/GameDevelopKnowledgeBase) |
+| aceliu451-pixel/transcribe-podcast | Python | 0 | MIT | agent-skills, podcast, python | [repo](https://github.com/aceliu451-pixel/transcribe-podcast) |
 
 ## Projetos pulados (licenças não-free / enterprise)
 
@@ -1757,6 +1759,7 @@ updatedAt: 2027-01-01
 - gm24680/security-plus-practice-lab — licença: unknown
 - nmajufavour16/VideoAgent-Engine — licença: unknown
 - zara-amir/topic-engine — licença: unknown
+- jpjuancho56-cpu/local-lingo — licença: unknown
 
 ## MCPs inválidos (HTTP != 200)
 

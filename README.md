@@ -302,6 +302,10 @@ Changelog automático (gerado pelas ações do GitHub):
 
 ## MCPs Descoveltos pelo Keyhunter
 
+| 2027-01-02T04:35:59.022Z | natsu1211/GameDevelopKnowledgeBase | 0 | MIT | 200 |
+
+| 2027-01-02T04:35:59.829Z | aceliu451-pixel/transcribe-podcast | 0 | MIT | 200 |
+
 | 2027-01-01T19:21:59.068Z | alfredang/LahLahMarketing | 0 | MIT | 200 |
 
 | 2027-01-01T19:22:00.015Z | abdelrahman-systems/personal_kb | 0 | MIT | 200 |
